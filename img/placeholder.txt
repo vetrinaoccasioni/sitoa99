@@ -1,0 +1,1 @@
+Cartella img/ per le immagini delle guide.
