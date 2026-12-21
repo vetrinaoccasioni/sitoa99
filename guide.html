@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide e soluzioni | SitoA99 — Il tuo sito vetrina a 99€</title>
+<meta name="description" content="Guide pratiche e soluzioni per negozi, artigiani e professionisti: Google, social, vendite online, email e strumenti utili, spiegati semplici. Di Gianluca Bisesi, Termini Imerese.">
+<link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+  <link rel="icon" type="image/webp" href="logo.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Guide e soluzioni | SitoA99 — Il tuo sito vetrina a 99€">
+  <meta property="og:description" content="Guide pratiche e soluzioni per negozi, artigiani e professionisti: Google, social, vendite online, email e strumenti utili, spiegati semplici.">
+  <meta property="og:url" content="https://sitoa99.it/guide.html">
+  <meta property="og:image" content="https://sitoa99.it/logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+<style>
+.guide-list{list-style:none;padding:0;margin:0 0 34px}
+.guide-list li{padding:9px 0;border-bottom:1px solid #dde5df}
+.guide-list a{color:#075c40;font-weight:600;text-decoration:none}
+.guide-list a:hover{text-decoration:underline}
+.cerca-soluzione{padding-top:10px;padding-bottom:6px}
+.cerca-box{display:flex;gap:8px;max-width:640px;margin:14px 0 6px}
+.cerca-box input{flex:1;padding:14px 18px;font-size:1.05rem;border:2px solid #0b7a55;border-radius:999px;outline:none;font:inherit}
+.cerca-box button{background:#0b7a55;color:#fff;border:none;border-radius:999px;width:52px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.cerca-box button:hover{background:#075c40}
+.cerca-risultati{max-width:640px}
+.cerca-risultati a,.cerca-risultati span{display:block;padding:10px 14px;border:1px solid #dde5df;border-radius:10px;margin-top:8px;text-decoration:none;color:#075c40;font-weight:600;background:#fff}
+.cerca-risultati a:hover{border-color:#0b7a55}
+.cerca-risultati span{color:#5a6b64;font-weight:400}
+.cerca-risultati .nessuno{border:none;background:none;color:#5a6b64;font-weight:400;padding:10px 2px}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a href="index.html"><img src="logo.webp" alt="Logo SitoA99 — Il tuo sito vetrina a 99€"></a>
+      <div>
+        <span class="brand-name">SitoA99</span>
+        <span class="brand-sub">Il tuo sito vetrina</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="guide.html">Guide e soluzioni</a>
+      <a href="index.html#pacchetti">Pacchetti</a>
+      <a href="index.html#contatti">Contatti</a>
+      <a href="account.html" id="auth-link">Accedi</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero2">
+  <div class="container">
+    <span class="kicker">Guide pratiche gratuite</span>
+    <h1>Guide e soluzioni</h1>
+    <p class="hero-lead">Risposte pratiche, spiegate semplici, ai problemi di ogni giorno di chi ha un negozio, un'attività o una professione: andare oltre le basi su Google, usare le funzioni dei social che nessuno ti ha mostrato, vendere su più canali e lavorare meglio con email e strumenti. Nuove guide ogni giorno.</p>
+  </div>
+</section>
+
+<section class="section cerca-soluzione">
+  <div class="container">
+    <h2>Cerca la tua soluzione</h2>
+    <p class="section-lead">Scrivi cosa stai cercando: ti mostriamo subito la guida giusta.</p>
+    <form id="cerca-form" class="cerca-box" action="guide.html" method="get">
+      <input type="search" id="cerca-input" name="q" placeholder="Es. scheda doppia, buoni regalo, email nello spam…" aria-label="Cerca la tua soluzione">
+      <button type="submit" aria-label="Cerca"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><line x1="16" y1="16" x2="21.5" y2="21.5"></line></svg></button>
+    </form>
+    <div id="cerca-risultati" class="cerca-risultati"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Google e mappe: oltre le basi</h2>
+    <ul class="guide-list">
+      <li><a href="post-su-google-aggiornamenti-scheda.html">Post su Google: gli aggiornamenti gratuiti sulla scheda che quasi nessuno usa</a></li>
+      <li><a href="attributi-scheda-google-scelte.html">Attributi della scheda Google: le informazioni extra che fanno scegliere te</a></li>
+      <li><a href="scheda-google-doppia-duplicata.html">Scheda Google doppia o duplicata: come unirla e non perdere le recensioni</a></li>
+      <li><a href="scheda-google-attivita-a-domicilio.html">Attività a domicilio o senza vetrina: la scheda Google per chi lavora dai clienti</a></li>
+      <li><a href="seconda-sede-schede-google-sito.html">Seconda sede in arrivo: schede Google e sito quando apri un altro punto vendita</a></li>
+      <li><a href="statistiche-scheda-google-mensili.html">Statistiche della scheda Google: cosa guardare ogni mese in 10 minuti</a></li>
+      <li><a href="foto-360-tour-virtuale-locale.html">Foto a 360° e tour virtuale: far entrare i clienti prima che escano di casa</a></li>
+      <li><a href="recensioni-tripadvisor-ristoranti-bb.html">Recensioni su TripAdvisor: guida per ristoranti, B&amp;B e attività turistiche</a></li>
+      <li><a href="cambiare-nome-attivita-online.html">Cambiare nome all'attività: tutti i posti online da aggiornare senza perdere clienti</a></li>
+      <li><a href="chiudere-vendere-attivita-online.html">Chiudere o vendere l'attività: cosa fare di sito, schede e pagine social</a></li>
+    </ul>
+
+    <h2>Social: le funzioni che non stai usando</h2>
+    <ul class="guide-list">
+      <li><a href="bio-instagram-che-vende.html">Bio di Instagram che vende: cosa scrivere in quattro righe</a></li>
+      <li><a href="link-in-bio-pagina-collegamenti.html">Link in bio: una pagina con tutti i tuoi collegamenti</a></li>
+      <li><a href="caroselli-instagram-che-funzionano.html">Caroselli di Instagram: il formato che fa salvare e condividere i post</a></li>
+      <li><a href="post-collaborativi-instagram.html">Post collaborativi su Instagram: pubblicare insieme a un'altra attività</a></li>
+      <li><a href="gruppo-facebook-clienti.html">Creare un gruppo Facebook per i tuoi clienti: quando conviene e come gestirlo</a></li>
+      <li><a href="eventi-facebook-inaugurazioni-serate.html">Eventi Facebook: inaugurazioni, serate e giornate speciali fatte bene</a></li>
+      <li><a href="ruoli-pagina-facebook-collaboratori.html">Ruoli della Pagina Facebook: farti aiutare senza dare la password a nessuno</a></li>
+      <li><a href="meta-business-suite-telefono.html">Meta Business Suite dal telefono: Pagina e Instagram da un'unica app</a></li>
+      <li><a href="programmare-post-social-pilota-automatico.html">Programmare i post dei social: una settimana di contenuti in un'ora</a></li>
+      <li><a href="dirette-facebook-instagram-vendere-dal-vivo.html">Dirette su Facebook e Instagram: presentare prodotti e rispondere dal vivo</a></li>
+    </ul>
+
+    <h2>Vendere online: canali in più</h2>
+    <ul class="guide-list">
+      <li><a href="vendere-facebook-marketplace-negozio.html">Vendere su Facebook Marketplace da negozio: regole e trucchi</a></li>
+      <li><a href="instagram-shopping-taggare-prodotti.html">Instagram Shopping: taggare i prodotti nelle foto e nei reel</a></li>
+      <li><a href="schede-prodotto-gratuite-google.html">Schede prodotto gratuite su Google: comparire quando cercano cosa vendi</a></li>
+      <li><a href="vendere-amazon-ebay-negozio-locale.html">Vendere su Amazon ed eBay: cosa deve sapere un negozio locale prima di iniziare</a></li>
+      <li><a href="buoni-regalo-gift-card-vendere.html">Buoni regalo e gift card: venderli online e in negozio senza complicazioni</a></li>
+      <li><a href="google-ads-attivita-locale-basi.html">Google Ads per attività locali: le basi per non buttare i primi 100 euro</a></li>
+      <li><a href="remarketing-spiegato-semplice.html">Remarketing spiegato semplice: la pubblicità che parla a chi ti ha già visto</a></li>
+      <li><a href="segmentare-clienti-messaggi-diversi.html">Segmentare i clienti: messaggi diversi per chi compra, chi guarda e chi è sparito</a></li>
+      <li><a href="riattivare-clienti-dormienti.html">Riattivare i clienti dormienti: una campagna semplice in 3 messaggi</a></li>
+      <li><a href="cercare-personale-annuncio-online.html">Cercare personale online: scrivere un annuncio di lavoro che porta candidature giuste</a></li>
+    </ul>
+
+    <h2>Email e messaggi: strumenti da professionisti</h2>
+    <ul class="guide-list">
+      <li><a href="firma-email-professionale.html">Firma email professionale: cosa metterci per sembrare un'azienda vera</a></li>
+      <li><a href="risposta-automatica-email-ferie-chiusure.html">Risposta automatica alle email: ferie, chiusure e tempi di attesa senza perdere clienti</a></li>
+      <li><a href="email-nello-spam-come-evitarlo.html">Perché le tue email finiscono nello spam (e come evitarlo)</a></li>
+      <li><a href="oggetto-email-newsletter-aperta.html">Oggetto dell'email: la riga che decide se la tua newsletter viene aperta</a></li>
+      <li><a href="email-di-benvenuto-nuovi-iscritti.html">Email di benvenuto: il primo messaggio per chi si iscrive alla newsletter</a></li>
+      <li><a href="far-crescere-lista-email-iscritti.html">Far crescere la lista email: iscritti veri in negozio e online, senza comprare indirizzi</a></li>
+      <li><a href="liste-broadcast-whatsapp-offerte.html">Liste broadcast di WhatsApp: offerte ai clienti senza gruppi caotici</a></li>
+      <li><a href="canale-whatsapp-attivita-novita.html">Canale WhatsApp dell'attività: cos'è e come usarlo per le novità</a></li>
+      <li><a href="stato-whatsapp-offerte-giorno.html">Stato di WhatsApp: le offerte del giorno che spariscono in 24 ore</a></li>
+      <li><a href="whatsapp-web-computer-negozio.html">WhatsApp Web sul computer del negozio: rispondere ai clienti con la tastiera vera</a></li>
+    </ul>
+
+    <h2>Sito web: pagine e funzioni che mancano</h2>
+    <ul class="guide-list">
+      <li><a href="pagina-chi-siamo-raccontare-attivita.html">Pagina «Chi siamo»: raccontare la tua attività senza sembrare un curriculum</a></li>
+      <li><a href="pagina-faq-sito-domande-frequenti.html">Pagina delle domande frequenti (FAQ): le risposte che ti fanno risparmiare telefonate</a></li>
+      <li><a href="testimonianze-sul-sito-recensioni-clienti.html">Testimonianze sul sito: usare le parole dei clienti senza inventarne nessuna</a></li>
+      <li><a href="blog-attivita-articoli-sito.html">Blog dell'attività: a cosa serve davvero (e quando non serve)</a></li>
+      <li><a href="foto-prodotto-telefono-vendita.html">Foto prodotto con il telefono: far vendere i tuoi articoli online</a></li>
+      <li><a href="chat-sul-sito-visitatori.html">Chat sul sito: rispondere ai visitatori in tempo reale ha senso per te?</a></li>
+      <li><a href="trasferire-dominio-senza-perdere-email.html">Trasferire un dominio (o cambiare sito) senza perdere email e visite</a></li>
+      <li><a href="backup-del-sito-copie-sicurezza.html">Backup del sito: la copia di sicurezza che ti salva il lavoro di anni</a></li>
+      <li><a href="sito-hackerato-segnali-rimedi.html">Sito hackerato: i segnali per accorgersene e i primi passi giusti</a></li>
+      <li><a href="google-search-console-sito.html">Google Search Console: lo strumento gratuito che ti dice come Google vede il tuo sito</a></li>
+    </ul>
+
+    <h2>Strumenti, sicurezza e organizzazione</h2>
+    <ul class="guide-list">
+      <li><a href="intelligenza-artificiale-testi-attivita.html">Intelligenza artificiale per i testi dell'attività: cosa farle fare (e cosa no)</a></li>
+      <li><a href="foto-ai-immagini-attivita-pro-contro.html">Foto create con l'intelligenza artificiale: quando usarle e quando sono un problema</a></li>
+      <li><a href="guardare-concorrenti-online-cosa-copiare.html">Guardare i concorrenti online: cosa osservare, cosa imparare, cosa non copiare mai</a></li>
+      <li><a href="micro-influencer-locali-collaborazioni.html">Micro-influencer locali: collaborazioni piccole che funzionano per le attività del territorio</a></li>
+      <li><a href="giornali-locali-online-visibilita.html">Giornali locali online: come finire nelle notizie della tua zona (senza comprare pubblicità)</a></li>
+      <li><a href="foto-gratuite-licenze-immagini-sito.html">Foto gratuite per il sito: dove trovarle e cosa dicono davvero le licenze</a></li>
+      <li><a href="pec-quando-serve-attivita.html">PEC per l'attività: quando serve davvero e come usarla senza confonderla con l'email normale</a></li>
+      <li><a href="scanner-telefono-documenti-attivita.html">Scanner dal telefono: digitalizzare documenti e scontrini dell'attività senza comprare nulla</a></li>
+      <li><a href="dettatura-vocale-messaggi-testi.html">Dettatura vocale: scrivere messaggi, preventivi e testi parlando (in metà tempo)</a></li>
+      <li><a href="notifiche-telefono-lavoro-senza-distrazioni.html">Notifiche del telefono: far arrivare solo quelle del lavoro (senza perdere quelle dei clienti)</a></li>
+    </ul>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="nl-band">
+      <h2>Non trovi la risposta?</h2>
+      <p>Raccontaci cosa ti serve: se vuoi, al tuo sito e ai tuoi social pensiamo noi, a partire da 99€ una tantum.</p>
+      <a class="btn btn-green" href="index.html#contatti">Contattaci</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>SitoA99</strong> è un servizio di <strong>Siti Web &amp; Social Media Manager</strong> — Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+  </div>
+</footer>
+
+<script type="module" src="auth.js"></script>
+
+<!-- RETE VETRINA -->
+<div style="background:#122019;color:#cfe0d6;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<strong>La nostra rete</strong><br>
+<a href="https://vetrinaoccasioni.site/" style="color:#ffb37a">Vetrina Occasioni</a> &middot;
+<a href="https://vetrinaauto.space/" style="color:#ffb37a">Vetrina Auto</a> &middot;
+<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb37a">Vetrina Termini Imerese</a> &middot;
+<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb37a">Gianluca Bisesi Social Media Manager</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb37a">Sito a 99€</a> &middot;
+<a href="https://www.vetrina2027.it/" style="color:#ffb37a">Siti Web &amp; Social Media Manager</a>
+</div>
+<script>
+(function(){
+  var servizi = [
+    {t:"Sito vetrina: cos'è, per chi è, cosa include e quanto costa", u:"https://gianlucabisesisocialmediamanager.space/sito-vetrina.html", k:"sito vetrina prezzo costo negozio"},
+    {t:"Negozio online (e-commerce): vendere su internet", u:"https://gianlucabisesisocialmediamanager.space/e-commerce.html", k:"ecommerce vendere online negozio shop"},
+    {t:"Sito per ristoranti e pizzerie: menù, prenotazioni e ordini", u:"https://gianlucabisesisocialmediamanager.space/sito-ristorante.html", k:"ristorante pizzeria menu prenotazioni ordini"},
+    {t:"Sito per hotel, B&B e case vacanza: più prenotazioni dirette", u:"https://gianlucabisesisocialmediamanager.space/sito-hotel-bb.html", k:"hotel bb bed breakfast case vacanza prenotazioni booking"},
+    {t:"Sito per professionisti e artigiani: farsi scegliere dai clienti", u:"https://gianlucabisesisocialmediamanager.space/sito-professionisti.html", k:"professionisti artigiani avvocato idraulico elettricista"},
+    {t:"Portfolio per fotografi e creativi: mostrare i propri lavori", u:"https://gianlucabisesisocialmediamanager.space/portfolio.html", k:"portfolio fotografo lavori foto creativi"},
+    {t:"Blog e sito di contenuti: attirare clienti con gli articoli", u:"https://gianlucabisesisocialmediamanager.space/blog.html", k:"blog articoli contenuti scrivere"},
+    {t:"Landing page per promozioni: una pagina che vende un'offerta", u:"https://gianlucabisesisocialmediamanager.space/landing-page.html", k:"landing page promozione offerta campagna"}
+  ];
+  var dati = servizi.slice();
+  document.querySelectorAll('.guide-list li').forEach(function(li){
+    var a = li.querySelector('a');
+    var titolo = li.textContent.replace('(in arrivo)','').trim();
+    dati.push({t: titolo, u: a ? a.getAttribute('href') : null, k: ""});
+  });
+  function norm(s){ return (s||"").toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+  var input = document.getElementById('cerca-input');
+  var box = document.getElementById('cerca-risultati');
+  var form = document.getElementById('cerca-form');
+  function cerca(){
+    var q = norm(input.value).trim();
+    box.innerHTML = "";
+    if(q.length < 2){ return; }
+    var parole = q.split(/\s+/);
+    var trovati = dati.filter(function(d){
+      var testo = norm(d.t + " " + (d.k||""));
+      return parole.every(function(p){ return testo.indexOf(p) !== -1; });
+    }).slice(0, 10);
+    if(trovati.length === 0){
+      box.innerHTML = '<span class="nessuno">Per questa ricerca non c\'è ancora una guida pronta. Scrivici a <a href="mailto:contatti@vetrina2027.it">contatti@vetrina2027.it</a>: la prepariamo noi.</span>';
+      return;
+    }
+    trovati.forEach(function(d){
+      if(d.u){
+        var a = document.createElement('a');
+        a.href = d.u; a.textContent = d.t;
+        box.appendChild(a);
+      } else {
+        var s = document.createElement('span');
+        s.textContent = d.t + " (in arrivo)";
+        box.appendChild(s);
+      }
+    });
+  }
+  input.addEventListener('input', cerca);
+  form.addEventListener('submit', function(e){ e.preventDefault(); cerca(); });
+  var q0 = new URLSearchParams(location.search).get('q');
+  if(q0){ input.value = q0; cerca(); }
+})();
+</script>
+</body>
+</html>
