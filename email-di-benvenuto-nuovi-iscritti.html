@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Email di benvenuto: il primo messaggio per chi si iscrive alla newsletter | Guide e soluzioni — SitoA99</title>
+<meta name="description" content="L'email di benvenuto è la più aperta di tutte: presentati, conferma cosa riceverà l'iscritto e guidalo al primo passo. Come scriverla e cosa non metterci.">
+<link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+  <link rel="icon" type="image/webp" href="logo.webp">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Email di benvenuto: il primo messaggio per chi si iscrive alla newsletter | Guide e soluzioni — SitoA99">
+  <meta property="og:description" content="L'email di benvenuto è la più aperta di tutte: presentati, conferma cosa riceverà l'iscritto e guidalo al primo passo. Come scriverla e cosa non metterci.">
+  <meta property="og:url" content="https://sitoa99.it/email-di-benvenuto-nuovi-iscritti.html">
+  <meta property="og:image" content="https://sitoa99.it/logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+<style>
+.guida-articolo{max-width:820px}
+.guida-articolo h1{font-size:2.15rem;margin-bottom:16px}
+.guida-articolo h2{font-size:1.55rem;margin-top:34px}
+.guida-articolo h3{margin-top:20px}
+.guida-articolo p,.guida-articolo li{line-height:1.7}
+.guida-articolo ol,.guida-articolo ul{margin:10px 0 10px 22px}
+.guida-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.guida-gallery img{width:100%;height:190px;object-fit:cover;border-radius:14px}
+@media(max-width:700px){.guida-gallery{grid-template-columns:1fr 1fr}.guida-gallery img{height:150px}.guida-articolo h1{font-size:1.8rem}}
+.firma{margin-top:36px;color:#5a6b64;font-style:italic}
+.promo-banner a.mailto-btn{display:inline-block;background:#fff;color:#e85f04;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;margin:10px 6px 0 0}
+.promo-banner a.wa-btn{display:inline-block;background:#25d366;color:#fff;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a href="index.html"><img src="logo.webp" alt="Logo SitoA99 — Il tuo sito vetrina a 99€"></a>
+      <div>
+        <span class="brand-name">SitoA99</span>
+        <span class="brand-sub">Il tuo sito vetrina</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="guide.html">Guide e soluzioni</a>
+      <a href="index.html#pacchetti">Pacchetti</a>
+      <a href="index.html#contatti">Contatti</a>
+      <a href="account.html" id="auth-link">Accedi</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container guida-articolo">
+    <p><a href="guide.html">&larr; Tutte le guide</a></p>
+    <h1>Email di benvenuto: il primo messaggio per chi si iscrive alla newsletter</h1>
+    <p>Quando una persona si iscrive alla tua newsletter, c'è un momento d'oro: è curiosa, si aspetta tue notizie e aprirà la prima email con una probabilità doppia rispetto alle successive. Quella email è il benvenuto: se è fredda («Iscrizione confermata») sprechi il momento migliore; se è fatta bene, trasforma un iscritto in un cliente che ti conosce già. Ecco come scriverla, una volta, perché poi parte da sola in automatico.</p>
+    <div class="guida-gallery">
+      <img src="img/blog-1.jpg" alt="Scrivere contenuti per il web dell'attività">
+      <img src="img/blog-2.jpg" alt="Pianificare i contenuti e le idee dell'attività">
+      <img src="img/portfolio-1.jpg" alt="Fotocamera e attrezzatura di un creativo al lavoro">
+    </div>
+    <h2>I tre compiti dell'email di benvenuto</h2>
+    <p>Il benvenuto deve fare tre cose in poche righe: confermare che l'iscrizione è andata a buon fine, dire cosa riceverà l'iscritto (e ogni quanto), e proporre un primo passo piccolo e piacevole. Nient'altro: è una stretta di mano, non un listino.</p>
+    <ol>
+      <li>Conferma e grazie: «Benvenuto tra i nostri lettori» con il nome dell'attività ben chiaro</li>
+      <li>Aspettative oneste: «Una volta al mese: novità, consigli e offerte riservate. Niente spam»</li>
+      <li>Primo passo: l'invito a fare una cosa sola (leggere la guida più utile, vedere le novità, usare il piccolo vantaggio di benvenuto)</li>
+      <li>Firma personale: nome e volto dell'attività battono il logo anonimo</li>
+    </ol>
+    <h2>Il vantaggio di benvenuto: sì, ma con criterio</h2>
+    <p>Molte attività offrono un piccolo incentivo all'iscrizione (uno sconto, un contenuto gratuito, una consulenza breve). Se lo hai promesso nel modulo di iscrizione, l'email di benvenuto deve consegnarlo subito, in alto, senza farlo cercare. Se non lo hai promesso, non sei obbligato a inventarlo: un contenuto davvero utile (la tua guida migliore, la lista dei servizi con prezzi) può valere quanto uno sconto e non svaluta nulla.</p>
+    <ul>
+      <li>Promesso = consegnato subito: codice o collegamento nella prima schermata dell'email</li>
+      <li>Scadenza breve e chiara per l'incentivo (15-30 giorni): aiuta a usarlo senza pressioni</li>
+      <li>Mai sconti enormi di benvenuto: attirano cacciatori di sconti, non clienti</li>
+    </ul>
+    <h2>Il tono: una persona, non un ufficio marketing</h2>
+    <p>Scrivi come parleresti a un cliente appena entrato in negozio: due righe su chi sei e cosa fai, perché hai aperto questa newsletter e cosa ci troverà lui. Per le attività locali, il riferimento al territorio crea vicinanza immediata: «dal nostro negozio a Termini Imerese» vale più di mille aggettivi.</p>
+    <ul>
+      <li>Presentazione breve: chi sei, da quanto tempo, cosa fai meglio</li>
+      <li>Perché scrivi: consigli pratici dal tuo mestiere, non «comunicazioni commerciali»</li>
+      <li>Invito alla risposta: «Rispondi a questa email e raccontaci cosa ti interessa» — le risposte migliorano anche la consegna futura</li>
+    </ul>
+    <h2>Automatizzarla e misurarla</h2>
+    <p>Tutte le piattaforme newsletter permettono di impostare il benvenuto automatico all'iscrizione: si scrive una volta e parte da solo, per sempre. Controlla ogni tanto il suo tasso di apertura (sarà il più alto delle tue email) e aggiorna i contenuti quando cambiano servizi o inviti. Se gli iscritti arrivano da più punti (sito, negozio, social), un unico benvenuto ben fatto basta quasi sempre.</p>
+    <ul>
+      <li>Imposta l'invio immediato: il benvenuto dopo 3 giorni è un'occasione persa</li>
+      <li>Collega il modulo del sito e quello social alla stessa automazione</li>
+      <li>Rileggi il benvenuto ogni 6 mesi: inviti scaduti e servizi cambiati vanno aggiornati</li>
+    </ul>
+    <h2>Gli errori da evitare</h2>
+    <ul>
+      <li><strong>Benvenuto burocratico («La tua iscrizione è stata registrata»)</strong>: è il messaggio più aperto che avrai: sprecarlo con una ricevuta è un peccato capitale</li>
+      <li><strong>Subito un catalogo di offerte</strong>: chi si è appena iscritto vuole conoscerti, non essere venduto: prima relazione, poi commercio</li>
+      <li><strong>Promessa nel modulo e niente nell'email</strong>: se il modulo dice «ricevi il tuo sconto» e il benvenuto non lo contiene, la fiducia nasce già incrinata</li>
+      <li><strong>Nessuna aspettativa sui tempi</strong>: dire «una volta al mese» previene le segnalazioni spam di chi si sente invaso a ogni email</li>
+    </ul>
+    <h2>Domande frequenti</h2>
+    <h3>Serve anche se ho pochissimi iscritti?</h3>
+    <p>Sì: il benvenuto si scrive una volta e lavora per ogni futuro iscritto. Con pochi iscritti, tra l'altro, puoi permetterti di rispondere personalmente alle risposte.</p>
+    <h3>Benvenuto singolo o serie di 2-3 email?</h3>
+    <p>Per una piccola attività, un benvenuto singolo ben fatto basta. La serie ha senso solo se hai contenuti seri da distribuire (una mini-guida in 3 parti, per esempio).</p>
+    <div class="promo-banner">
+      <h3>Vuoi che lo facciamo noi?</h3>
+      <p>Creiamo il tuo sito vetrina a <strong>99€ una tantum</strong> con 3 email personalizzate incluse, lo colleghiamo alla scheda Google e ai social e lo segnaliamo ai motori di ricerca. Gestione social a 99€/mese, pacchetto completo a 150€/mese.</p>
+      <a class="mailto-btn" href="mailto:contatti@vetrina2027.it">Scrivici a contatti@vetrina2027.it</a>
+      <a class="wa-btn" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni%20sui%20vostri%20servizi" target="_blank" rel="noopener">Scrivimi su WhatsApp</a>
+    </div>
+
+    <p class="firma">Guida di Gianluca Bisesi — SitoA99, un servizio di Siti Web &amp; Social Media Manager, Termini Imerese.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>SitoA99</strong> è un servizio di <strong>Siti Web &amp; Social Media Manager</strong> — Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+  </div>
+</footer>
+
+<script type="module" src="auth.js"></script>
+
+<!-- RETE VETRINA -->
+<div style="background:#122019;color:#cfe0d6;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<strong>La nostra rete</strong><br>
+<a href="https://vetrinaoccasioni.site/" style="color:#ffb37a">Vetrina Occasioni</a> &middot;
+<a href="https://vetrinaauto.space/" style="color:#ffb37a">Vetrina Auto</a> &middot;
+<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb37a">Vetrina Termini Imerese</a> &middot;
+<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb37a">Gianluca Bisesi Social Media Manager</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb37a">Sito a 99€</a> &middot;
+<a href="https://www.vetrina2027.it/" style="color:#ffb37a">Siti Web &amp; Social Media Manager</a>
+</div>
+</body>
+</html>

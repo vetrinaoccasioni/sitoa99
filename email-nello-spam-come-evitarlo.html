@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Perché le tue email finiscono nello spam (e come evitarlo) | Guide e soluzioni — SitoA99</title>
+<meta name="description" content="Preventivi e newsletter che finiscono nello spam sono soldi persi. Le cause vere: reputazione, parole, liste sporche e autenticazioni mancanti. Come rimediare.">
+<link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+  <link rel="icon" type="image/webp" href="logo.webp">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Perché le tue email finiscono nello spam (e come evitarlo) | Guide e soluzioni — SitoA99">
+  <meta property="og:description" content="Preventivi e newsletter che finiscono nello spam sono soldi persi. Le cause vere: reputazione, parole, liste sporche e autenticazioni mancanti. Come rimediare.">
+  <meta property="og:url" content="https://sitoa99.it/email-nello-spam-come-evitarlo.html">
+  <meta property="og:image" content="https://sitoa99.it/logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+<style>
+.guida-articolo{max-width:820px}
+.guida-articolo h1{font-size:2.15rem;margin-bottom:16px}
+.guida-articolo h2{font-size:1.55rem;margin-top:34px}
+.guida-articolo h3{margin-top:20px}
+.guida-articolo p,.guida-articolo li{line-height:1.7}
+.guida-articolo ol,.guida-articolo ul{margin:10px 0 10px 22px}
+.guida-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.guida-gallery img{width:100%;height:190px;object-fit:cover;border-radius:14px}
+@media(max-width:700px){.guida-gallery{grid-template-columns:1fr 1fr}.guida-gallery img{height:150px}.guida-articolo h1{font-size:1.8rem}}
+.firma{margin-top:36px;color:#5a6b64;font-style:italic}
+.promo-banner a.mailto-btn{display:inline-block;background:#fff;color:#e85f04;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;margin:10px 6px 0 0}
+.promo-banner a.wa-btn{display:inline-block;background:#25d366;color:#fff;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a href="index.html"><img src="logo.webp" alt="Logo SitoA99 — Il tuo sito vetrina a 99€"></a>
+      <div>
+        <span class="brand-name">SitoA99</span>
+        <span class="brand-sub">Il tuo sito vetrina</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="guide.html">Guide e soluzioni</a>
+      <a href="index.html#pacchetti">Pacchetti</a>
+      <a href="index.html#contatti">Contatti</a>
+      <a href="account.html" id="auth-link">Accedi</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container guida-articolo">
+    <p><a href="guide.html">&larr; Tutte le guide</a></p>
+    <h1>Perché le tue email finiscono nello spam (e come evitarlo)</h1>
+    <p>«Le ho mandato il preventivo tre volte!» — e il cliente non ha mai visto nulla, perché le email erano nella cartella spam. Capita a preventivi, fatture, conferme e soprattutto alle newsletter delle piccole attività, spesso senza che il mittente se ne accorga. I filtri antispam giudicano te, le tue parole e le tue abitudini di invio. La buona notizia: quasi tutte le cause si possono correggere. Ecco la mappa completa, in ordine di importanza.</p>
+    <div class="guida-gallery">
+      <img src="img/ristorante-1.jpg" alt="Interno di un ristorante accogliente">
+      <img src="img/ristorante-2.jpg" alt="Tavoli apparecchiati in un locale">
+      <img src="img/ecommerce-1.jpg" alt="Pacchi pronti per la spedizione di un negozio online">
+    </div>
+    <h2>La causa numero uno: la reputazione del mittente</h2>
+    <p>Gmail, Libero e gli altri decidono in base alla storia del tuo indirizzo e del tuo dominio: se in passato molti hanno segnalato le tue email come spam, o se i tuoi messaggi vengono ignorati e cancellati senza apertura, i filtri si irrigidiscono. La reputazione si costruisce (e si distrugge) con le abitudini: liste pulite, invii regolari e contenuti che la gente apre davvero.</p>
+    <ul>
+      <li>Invia solo a chi ha un rapporto con te o ha dato il consenso: mai liste comprate o raccolte a caso</li>
+      <li>Cancella subito chi chiede di non ricevere più nulla: le segnalazioni spam nascono spesso da lì</li>
+      <li>Invii regolari e graduali battono «botte» enormi una volta l'anno da un indirizzo fermo</li>
+    </ul>
+    <h2>Le autenticazioni: SPF, DKIM e DMARC spiegati in una riga</h2>
+    <p>Sono tre «firme digitali» del dominio che dicono ai filtri: questa email viene davvero da noi. Senza, chiunque può fingere di scrivere dal tuo indirizzo e i filtri ti trattano da sospetto. Se le email partono dal tuo dominio (info@tuaattivita.it) o da una piattaforma newsletter, verifica con chi ti segue il sito/le email che siano configurate: è un controllo tecnico una tantum che alza moltissimo la consegna.</p>
+    <ul>
+      <li>SPF: dichiara quali server possono inviare per il tuo dominio</li>
+      <li>DKIM: firma crittografica che garantisce che il messaggio non è stato alterato</li>
+      <li>DMARC: dice ai filtri cosa fare dei messaggi che fingono di essere te</li>
+      <li>Senza queste, anche l'email più onesta parte svantaggiata</li>
+    </ul>
+    <h2>Contenuti che i filtri guardano storto</h2>
+    <p>I filtri leggono anche il messaggio: oggetti tutti in maiuscolo, punti esclamativi a raffica, parole da «vendita aggressiva» ripetute (GRATIS!!!, OFFERTA IMPERDIBILE, clicca subito), email fatte di una sola immagine gigante senza testo, collegamenti accorciati sospetti. Non esiste la lista magica di parole vietate, ma l'insieme di questi segnali — specie su un mittente con reputazione debole — spinge dritto nello spam.</p>
+    <ul>
+      <li>Oggetto normale, con maiuscole normali e una promessa vera</li>
+      <li>Testo vero e leggibile, non solo un volantino-immagine</li>
+      <li>Collegamenti completi e coerenti con il tuo dominio</li>
+      <li>Un solo invito chiaro invece di cinque pulsanti diversi</li>
+    </ul>
+    <h2>Liste sporche: il nemico silenzioso</h2>
+    <p>Ogni indirizzo inesistente a cui scrivi (rimbalzo) e ogni persona che ti segnala come spam abbassa la reputazione. Le liste vecchie sono piene di indirizzi morti: aziende chiuse, email cambiate, errori di battitura. Prima di un invio importante, fai pulizia: togli i rimbalzi degli invii precedenti e chi non apre da anni — o almeno, smetti di scrivere a chi non esiste.</p>
+    <ul>
+      <li>Dopo ogni invio, elimina gli indirizzi con errore permanente (rimbalzi «duri»)</li>
+      <li>Chi non apre da 12+ mesi: un ultimo messaggio di riattivazione, poi si archivia</li>
+      <li>Mai ricaricare vecchie liste «ritrovate» senza verifica: sono piene di trappole e indirizzi morti</li>
+    </ul>
+    <h2>Il test pratico in 5 minuti</h2>
+    <p>Prima di una campagna importante, manda l'email a te stesso su più caselle (Gmail, Libero, Outlook) e a un paio di persone fidate: se finisce nello spam anche da loro, fermati e correggi — oggetto, testo, mittente — invece di bruciare la lista intera. E chiedi ai clienti abituali di aggiungerti alla rubrica: è il segnale più forte che un filtro possa ricevere.</p>
+    <ul>
+      <li>Prova su almeno 2-3 provider diversi prima dell'invio vero</li>
+      <li>Controlla come si vede da telefono e senza immagini caricate</li>
+      <li>Nella prima email a un nuovo contatto, chiedi una risposta breve: le risposte migliorano la reputazione più di tutto</li>
+    </ul>
+    <h2>Gli errori da evitare</h2>
+    <ul>
+      <li><strong>Inviare da indirizzi gratuiti con nomi strani</strong>: «offerte-negozio-2024@gmail» parte già con un piede nello spam: usa il dominio della tua attività</li>
+      <li><strong>Comprare liste di indirizzi «di settore»</strong>: sono la via più rapida per segnalazioni, rimbalzi e blocco dell'account di invio</li>
+      <li><strong>Ignorare i rimbalzi e continuare a scrivere agli stessi indirizzi morti</strong>: ogni invio peggiora la reputazione e trascina nello spam anche le email ai clienti veri</li>
+      <li><strong>Nascondere il link di disiscrizione nelle newsletter</strong>: oltre a essere scorretto (e spesso illecito), spinge le persone a usare il pulsante «spam»: molto peggio</li>
+    </ul>
+    <h2>Domande frequenti</h2>
+    <h3>Come scopro se le mie email finiscono nello spam?</h3>
+    <p>Chiedi riscontro a qualche cliente e fai invii di prova sulle principali caselle. Le piattaforme newsletter mostrano anche tassi di consegna e segnalazioni: guardali dopo ogni invio.</p>
+    <h3>Il mio preventivo è finito nello spam del cliente: cosa faccio?</h3>
+    <p>Avvisalo con un altro canale (telefono o WhatsApp): «le ho mandato il preventivo, controlli anche la cartella spam». Poi lavora sulle cause con questa guida, perché ricapiterà.</p>
+    <div class="promo-banner">
+      <h3>Vuoi che lo facciamo noi?</h3>
+      <p>Creiamo il tuo sito vetrina a <strong>99€ una tantum</strong> con 3 email personalizzate incluse, lo colleghiamo alla scheda Google e ai social e lo segnaliamo ai motori di ricerca. Gestione social a 99€/mese, pacchetto completo a 150€/mese.</p>
+      <a class="mailto-btn" href="mailto:contatti@vetrina2027.it">Scrivici a contatti@vetrina2027.it</a>
+      <a class="wa-btn" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni%20sui%20vostri%20servizi" target="_blank" rel="noopener">Scrivimi su WhatsApp</a>
+    </div>
+
+    <p class="firma">Guida di Gianluca Bisesi — SitoA99, un servizio di Siti Web &amp; Social Media Manager, Termini Imerese.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>SitoA99</strong> è un servizio di <strong>Siti Web &amp; Social Media Manager</strong> — Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+  </div>
+</footer>
+
+<script type="module" src="auth.js"></script>
+
+<!-- RETE VETRINA -->
+<div style="background:#122019;color:#cfe0d6;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<strong>La nostra rete</strong><br>
+<a href="https://vetrinaoccasioni.site/" style="color:#ffb37a">Vetrina Occasioni</a> &middot;
+<a href="https://vetrinaauto.space/" style="color:#ffb37a">Vetrina Auto</a> &middot;
+<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb37a">Vetrina Termini Imerese</a> &middot;
+<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb37a">Gianluca Bisesi Social Media Manager</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb37a">Sito a 99€</a> &middot;
+<a href="https://www.vetrina2027.it/" style="color:#ffb37a">Siti Web &amp; Social Media Manager</a>
+</div>
+</body>
+</html>
