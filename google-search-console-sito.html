@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Google Search Console: lo strumento gratuito che ti dice come Google vede il tuo sito | Guide e soluzioni — SitoA99</title>
+<meta name="description" content="Search Console mostra per quali ricerche appari, se Google legge tutte le pagine e se ci sono problemi. La guida essenziale per un proprietario di sito non tecnico.">
+<link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+  <link rel="icon" type="image/webp" href="logo.webp">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Google Search Console: lo strumento gratuito che ti dice come Google vede il tuo sito | Guide e soluzioni — SitoA99">
+  <meta property="og:description" content="Search Console mostra per quali ricerche appari, se Google legge tutte le pagine e se ci sono problemi. La guida essenziale per un proprietario di sito non tecnico.">
+  <meta property="og:url" content="https://sitoa99.it/google-search-console-sito.html">
+  <meta property="og:image" content="https://sitoa99.it/logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+<style>
+.guida-articolo{max-width:820px}
+.guida-articolo h1{font-size:2.15rem;margin-bottom:16px}
+.guida-articolo h2{font-size:1.55rem;margin-top:34px}
+.guida-articolo h3{margin-top:20px}
+.guida-articolo p,.guida-articolo li{line-height:1.7}
+.guida-articolo ol,.guida-articolo ul{margin:10px 0 10px 22px}
+.guida-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.guida-gallery img{width:100%;height:190px;object-fit:cover;border-radius:14px}
+@media(max-width:700px){.guida-gallery{grid-template-columns:1fr 1fr}.guida-gallery img{height:150px}.guida-articolo h1{font-size:1.8rem}}
+.firma{margin-top:36px;color:#5a6b64;font-style:italic}
+.promo-banner a.mailto-btn{display:inline-block;background:#fff;color:#e85f04;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;margin:10px 6px 0 0}
+.promo-banner a.wa-btn{display:inline-block;background:#25d366;color:#fff;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a href="index.html"><img src="logo.webp" alt="Logo SitoA99 — Il tuo sito vetrina a 99€"></a>
+      <div>
+        <span class="brand-name">SitoA99</span>
+        <span class="brand-sub">Il tuo sito vetrina</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="guide.html">Guide e soluzioni</a>
+      <a href="index.html#pacchetti">Pacchetti</a>
+      <a href="index.html#contatti">Contatti</a>
+      <a href="account.html" id="auth-link">Accedi</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container guida-articolo">
+    <p><a href="guide.html">&larr; Tutte le guide</a></p>
+    <h1>Google Search Console: lo strumento gratuito che ti dice come Google vede il tuo sito</h1>
+    <p>Esiste uno strumento gratuito di Google fatto apposta per i proprietari di siti: la Search Console. Non è pubblicità e non è per tecnici: è il cruscotto che risponde a domande fondamentali — Google conosce tutte le mie pagine? Per quali ricerche mi mostra? Ci sono errori che mi nascondono? Se hai un sito e non l'hai mai aperta, stai guidando senza cruscotto. Ecco come usarla nelle sue tre funzioni che contano.</p>
+    <div class="guida-gallery">
+      <img src="img/blog-1.jpg" alt="Scrivere contenuti per il web dell'attività">
+      <img src="img/blog-2.jpg" alt="Pianificare i contenuti e le idee dell'attività">
+      <img src="img/portfolio-1.jpg" alt="Fotocamera e attrezzatura di un creativo al lavoro">
+    </div>
+    <h2>Cos'è e come si attiva</h2>
+    <p>La Search Console si collega al tuo sito con una verifica di proprietà (un piccolo file, un record sul dominio o tramite Analytics: chi ti ha fatto il sito può farlo in minuti). Da quel momento Google inizia a raccogliere i dati del TUO sito, visibili solo a te: ricerche, pagine, problemi. È gratuita e ufficiale: diffida di chi ti vende «analisi» che in realtà leggono questi stessi dati.</p>
+    <ul>
+      <li>Serve un account Google e la verifica di proprietà del dominio</li>
+      <li>I dati partono dall'attivazione: prima la attivi, prima hai storia da leggere</li>
+      <li>Se cambi fornitore del sito, verifica che l'accesso alla Console resti a te (è legato al tuo account)</li>
+    </ul>
+    <h2>Il rapporto che vale oro: le ricerche</h2>
+    <p>La sezione «Rendimento» elenca le parole reali con cui le persone ti hanno trovato (o visto) su Google: quante volte sei apparso, in che posizione media, quanti clic hai ricevuto. Per un'attività locale è una miniera: scopri che ti cercano con nomi di servizi che non avevi in pagina, o per zone che non citi — e puoi correggere i contenuti di conseguenza.</p>
+    <ul>
+      <li>Cerca le ricerche «quasi prime»: posizione 8-15 con tante visualizzazioni — migliorare quelle pagine paga subito</li>
+      <li>Confronta clic e visualizzazioni: apparire tanto e non essere cliccati significa titolo/descrizione deboli</li>
+      <li>Guarda le pagine più viste da Google: sono quelle da tenere aggiornate e complete</li>
+    </ul>
+    <h2>Copertura: Google legge tutte le tue pagine?</h2>
+    <p>La sezione sulle pagine indicizzate dice quali pagine Google ha nel suo indice e quali ha escluso, e perché. Errori tipici: pagine importanti escluse per un'impostazione sbagliata, pagine vecchie ancora indicizzate, duplicati. Per inviare le pagine nuove puoi usare lo strumento di controllo URL e «richiedere l'indicizzazione»: utile quando pubblichi una pagina importante e vuoi accelerarne la comparsa.</p>
+    <ul>
+      <li>Ogni pagina importante del sito deve risultare «indicizzata»: se manca, c'è un motivo da capire</li>
+      <li>La sitemap (la mappa del sito) va inviata dalla Console: aiuta Google a scoprire tutte le pagine</li>
+      <li>Errori 404 (pagine non trovate) ricorrenti: correggili con reindirizzamenti alle pagine giuste</li>
+    </ul>
+    <h2>Avvisi e problemi: la posta che non devi ignorare</h2>
+    <p>La Console avvisa (anche via email) di problemi seri: sito non raggiungibile, problemi di sicurezza, penalità manuali, pagine inutilizzabili da telefono. Sono messaggi da non cestinare: un problema di usabilità mobile, oggi, significa sparire dalle ricerche da telefono — cioè dalla maggior parte delle ricerche locali.</p>
+    <ul>
+      <li>Attiva le notifiche email della Console e leggile quando arrivano</li>
+      <li>Il rapporto sull'esperienza da mobile indica le pagine difficili da usare dal telefono</li>
+      <li>Dopo aver corretto un problema, usa il pulsante di verifica: Google ricontrolla e chiude la segnalazione</li>
+    </ul>
+    <h2>Gli errori da evitare</h2>
+    <ul>
+      <li><strong>Confondere Search Console con la pubblicità di Google</strong>: la Console è gratuita e riguarda i risultati naturali; gli annunci sono un altro strumento (a pagamento)</li>
+      <li><strong>Guardarla una volta e mai più</strong>: basta un'occhiata al mese: ricerche nuove e avvisi si vedono in cinque minuti</li>
+      <li><strong>Farsi spaventare da ogni «esclusione»</strong>: non tutte le pagine escluse sono un problema: alcune esclusioni sono normali (duplicati, pagine tecniche). Contano le pagine importanti mancanti</li>
+      <li><strong>Dare l'accesso a chiunque lo chieda</strong>: la Console mostra i dati del tuo traffico: l'accesso va dato solo a chi lavora davvero sul tuo sito</li>
+    </ul>
+    <h2>Domande frequenti</h2>
+    <h3>La Search Console migliora la posizione su Google?</h3>
+    <p>Non direttamente: ti mostra cosa non va e cosa cercano le persone. I miglioramenti li fai tu sui contenuti, con dati veri invece di intuizioni.</p>
+    <h3>Devo saper usare il computer bene per capirla?</h3>
+    <p>Le tre schermate di questa guida (Rendimento, Pagine, avvisi) si leggono senza competenze tecniche. Per gli interventi correttivi puoi farti aiutare, ma i dati devi guardarli tu.</p>
+    <div class="promo-banner">
+      <h3>Vuoi che lo facciamo noi?</h3>
+      <p>Creiamo il tuo sito vetrina a <strong>99€ una tantum</strong> con 3 email personalizzate incluse, lo colleghiamo alla scheda Google e ai social e lo segnaliamo ai motori di ricerca. Gestione social a 99€/mese, pacchetto completo a 150€/mese.</p>
+      <a class="mailto-btn" href="mailto:contatti@vetrina2027.it">Scrivici a contatti@vetrina2027.it</a>
+      <a class="wa-btn" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni%20sui%20vostri%20servizi" target="_blank" rel="noopener">Scrivimi su WhatsApp</a>
+    </div>
+
+    <p class="firma">Guida di Gianluca Bisesi — SitoA99, un servizio di Siti Web &amp; Social Media Manager, Termini Imerese.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>SitoA99</strong> è un servizio di <strong>Siti Web &amp; Social Media Manager</strong> — Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+  </div>
+</footer>
+
+<script type="module" src="auth.js"></script>
+
+<!-- RETE VETRINA -->
+<div style="background:#122019;color:#cfe0d6;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<strong>La nostra rete</strong><br>
+<a href="https://vetrinaoccasioni.site/" style="color:#ffb37a">Vetrina Occasioni</a> &middot;
+<a href="https://vetrinaauto.space/" style="color:#ffb37a">Vetrina Auto</a> &middot;
+<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb37a">Vetrina Termini Imerese</a> &middot;
+<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb37a">Gianluca Bisesi Social Media Manager</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb37a">Sito a 99€</a> &middot;
+<a href="https://www.vetrina2027.it/" style="color:#ffb37a">Siti Web &amp; Social Media Manager</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trasferire un dominio (o cambiare sito) senza perdere email e visite | Guide e soluzioni — SitoA99</title>
+<meta name="description" content="Cambiare fornitore del dominio o del sito è rischioso solo se improvvisato. I record da proteggere, la sequenza giusta e i controlli prima di staccare la spina.">
+<link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+  <link rel="icon" type="image/webp" href="logo.webp">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Trasferire un dominio (o cambiare sito) senza perdere email e visite | Guide e soluzioni — SitoA99">
+  <meta property="og:description" content="Cambiare fornitore del dominio o del sito è rischioso solo se improvvisato. I record da proteggere, la sequenza giusta e i controlli prima di staccare la spina.">
+  <meta property="og:url" content="https://sitoa99.it/trasferire-dominio-senza-perdere-email.html">
+  <meta property="og:image" content="https://sitoa99.it/logo.webp">
+  <meta name="twitter:card" content="summary_large_image">
+<style>
+.guida-articolo{max-width:820px}
+.guida-articolo h1{font-size:2.15rem;margin-bottom:16px}
+.guida-articolo h2{font-size:1.55rem;margin-top:34px}
+.guida-articolo h3{margin-top:20px}
+.guida-articolo p,.guida-articolo li{line-height:1.7}
+.guida-articolo ol,.guida-articolo ul{margin:10px 0 10px 22px}
+.guida-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
+.guida-gallery img{width:100%;height:190px;object-fit:cover;border-radius:14px}
+@media(max-width:700px){.guida-gallery{grid-template-columns:1fr 1fr}.guida-gallery img{height:150px}.guida-articolo h1{font-size:1.8rem}}
+.firma{margin-top:36px;color:#5a6b64;font-style:italic}
+.promo-banner a.mailto-btn{display:inline-block;background:#fff;color:#e85f04;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;margin:10px 6px 0 0}
+.promo-banner a.wa-btn{display:inline-block;background:#25d366;color:#fff;font-weight:700;padding:12px 22px;border-radius:999px;text-decoration:none;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a href="index.html"><img src="logo.webp" alt="Logo SitoA99 — Il tuo sito vetrina a 99€"></a>
+      <div>
+        <span class="brand-name">SitoA99</span>
+        <span class="brand-sub">Il tuo sito vetrina</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="guide.html">Guide e soluzioni</a>
+      <a href="index.html#pacchetti">Pacchetti</a>
+      <a href="index.html#contatti">Contatti</a>
+      <a href="account.html" id="auth-link">Accedi</a>
+    </nav>
+  </div>
+</header>
+
+<section class="section">
+  <div class="container guida-articolo">
+    <p><a href="guide.html">&larr; Tutte le guide</a></p>
+    <h1>Trasferire un dominio (o cambiare sito) senza perdere email e visite</h1>
+    <p>Prima o poi capita: vuoi cambiare fornitore del sito, spostare il dominio altrove, rifare tutto da capo. L'operazione in sé è semplice, ma fatta male produce i due disastri che ogni attività teme: le email dell'azienda che smettono di arrivare e il sito che sparisce da Google. Entrambi si evitano con una regola: prima si prepara e si verifica il nuovo, poi si sposta il traffico, e solo alla fine si spegne il vecchio. Ecco la sequenza sicura.</p>
+    <div class="guida-gallery">
+      <img src="img/professionisti-1.jpg" alt="Professionista al lavoro con il computer">
+      <img src="img/professionisti-2.jpg" alt="Ufficio moderno di un professionista">
+      <img src="img/professionisti-3.jpg" alt="Artigiano al lavoro nel suo laboratorio">
+    </div>
+    <h2>Le tre cose separate che spesso si confondono</h2>
+    <p>Dominio, sito ed email sono tre servizi distinti che possono vivere da fornitori diversi: il dominio è il nome (rinnovato da un registrar), il sito sono le pagine (su un hosting/piattaforma), le email viaggiano su server indicati dai record del dominio. La maggior parte dei problemi nasce dal confondere i piani: si «trasferisce il dominio» pensando di spostare tutto, e invece si rompono le email.</p>
+    <ul>
+      <li>Dominio: il nome e i suoi record (la «centrale» che indirizza tutto)</li>
+      <li>Sito: le pagine vere e proprie, che possono stare dove vuoi</li>
+      <li>Email: caselle e server di posta, indicati dai record MX del dominio</li>
+      <li>Cambiarne uno non deve toccare gli altri: va pianificato così</li>
+    </ul>
+    <h2>L'inventario prima di toccare qualsiasi cosa</h2>
+    <p>Prima di ogni spostamento, fotografa la situazione: dove è registrato il dominio e quando scade, dove sta il sito, dove sono le caselle email e quante sono, quali servizi usano il dominio (newsletter autenticate, Google Business, verifiche varie). E soprattutto: salva l'elenco dei record DNS attuali (A, CNAME, MX, TXT) — è la mappa che ti permette di ricostruire tutto se qualcosa va storto.</p>
+    <ol>
+      <li>Annota registrar, scadenze e credenziali di accesso a ogni pannello</li>
+      <li>Esporta o trascrivi TUTTI i record DNS attuali (compresi quelli «strani»: servono alle verifiche)</li>
+      <li>Elenca le caselle email esistenti e chi le usa</li>
+      <li>Controlla quali strumenti inviano email col tuo dominio (piattaforme newsletter, gestionali)</li>
+    </ol>
+    <h2>La sequenza sicura dello spostamento</h2>
+    <p>L'ordine corretto protegge continuità di sito ed email. Prima costruisci il nuovo sito (o prepari il nuovo spazio) su un indirizzo temporaneo e verifichi che tutto funzioni. Poi, se sposti le email, crea le stesse caselle sul nuovo servizio PRIMA di cambiare i record. Solo alla fine aggiorni i record del dominio per puntare al nuovo: sito prima o email prima a seconda dei casi, mai tutto insieme alla cieca.</p>
+    <ul>
+      <li>Nuovo sito pronto e verificato su indirizzo temporaneo</li>
+      <li>Nuove caselle create identiche, con le stesse password concordate con chi le usa</li>
+      <li>Cambio record in un momento di basso traffico, con la vecchia mappa alla mano</li>
+      <li>Vecchio servizio attivo ancora per alcuni giorni: è la tua rete di sicurezza</li>
+    </ul>
+    <h2>I controlli dopo il cambio (le prime 48 ore)</h2>
+    <p>Dopo il cambio dei record, il mondo impiega ore (a volte fino a 48) ad aggiornarsi: è la «propagazione». In questa finestra verifica: il sito risponde dal nuovo spazio, le email arrivano e partono da ogni casella, il modulo di contatto del sito consegna, le verifiche (SPF/DKIM per le newsletter) sono state ricreate. Solo quando tutto è verde da due giorni, lascia scadere il vecchio servizio.</p>
+    <ul>
+      <li>Test email in entrata e uscita per OGNI casella, da un indirizzo esterno</li>
+      <li>Prova del modulo contatti del sito: il messaggio deve arrivare alla casella giusta</li>
+      <li>Controllo che il dominio non abbia perso le pagine indicizzate (ricerca del tuo nome su Google)</li>
+      <li>Tieni i backup del vecchio sito finché il nuovo non è stabile da settimane</li>
+    </ul>
+    <h2>Gli errori da evitare</h2>
+    <ul>
+      <li><strong>Cancellare il vecchio servizio il giorno del passaggio</strong>: se qualcosa non torna, non hai più nulla da cui ripartire: sovrapponi i servizi per qualche giorno</li>
+      <li><strong>Cambiare i record «a memoria» senza la mappa salvata</strong>: un record TXT dimenticato può rompere le newsletter o le verifiche di Google: prima si fotografa, poi si tocca</li>
+      <li><strong>Spostare le email senza ricreare prima le caselle</strong>: nel frattempo chi ti scrive riceve errori di consegna: le caselle nuove devono esistere prima del cambio</li>
+      <li><strong>Fare il passaggio il venerdì sera prima di un weekend di lavoro pieno</strong>: scegli un momento tranquillo e presidiato: se serve assistenza, la trovi sveglia</li>
+    </ul>
+    <h2>Domande frequenti</h2>
+    <h3>Durante il trasferimento perdo le email vecchie?</h3>
+    <p>Le email già scaricate sui dispositivi restano; quelle sul server vanno migrate a parte se vuoi conservarle nel nuovo servizio. Pianificalo prima, non dopo.</p>
+    <h3>Quanto dura un trasferimento di dominio tra fornitori?</h3>
+    <p>Di norma alcuni giorni per il trasferimento formale; i cambi di puntamento (record) si propagano in poche ore. Nessuno dei due, se preparato, deve causare fermi visibili.</p>
+    <div class="promo-banner">
+      <h3>Vuoi che lo facciamo noi?</h3>
+      <p>Creiamo il tuo sito vetrina a <strong>99€ una tantum</strong> con 3 email personalizzate incluse, lo colleghiamo alla scheda Google e ai social e lo segnaliamo ai motori di ricerca. Gestione social a 99€/mese, pacchetto completo a 150€/mese.</p>
+      <a class="mailto-btn" href="mailto:contatti@vetrina2027.it">Scrivici a contatti@vetrina2027.it</a>
+      <a class="wa-btn" href="https://wa.me/393791607767?text=Buongiorno%2C%20vorrei%20informazioni%20sui%20vostri%20servizi" target="_blank" rel="noopener">Scrivimi su WhatsApp</a>
+    </div>
+
+    <p class="firma">Guida di Gianluca Bisesi — SitoA99, un servizio di Siti Web &amp; Social Media Manager, Termini Imerese.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>SitoA99</strong> è un servizio di <strong>Siti Web &amp; Social Media Manager</strong> — Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+  </div>
+</footer>
+
+<script type="module" src="auth.js"></script>
+
+<!-- RETE VETRINA -->
+<div style="background:#122019;color:#cfe0d6;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9">
+<strong>La nostra rete</strong><br>
+<a href="https://vetrinaoccasioni.site/" style="color:#ffb37a">Vetrina Occasioni</a> &middot;
+<a href="https://vetrinaauto.space/" style="color:#ffb37a">Vetrina Auto</a> &middot;
+<a href="https://vetrinaterminiimerese.fun/" style="color:#ffb37a">Vetrina Termini Imerese</a> &middot;
+<a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb37a">Gianluca Bisesi Social Media Manager</a> &middot;
+<a href="https://sitoa99.it/" style="color:#ffb37a">Sito a 99€</a> &middot;
+<a href="https://www.vetrina2027.it/" style="color:#ffb37a">Siti Web &amp; Social Media Manager</a>
+</div>
+</body>
+</html>
