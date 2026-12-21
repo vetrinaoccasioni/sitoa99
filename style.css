@@ -157,4 +157,8 @@ h2{font-size:2rem;margin-bottom:14px}
   .promo-band .btn{margin-left:0}
   .header-inner{justify-content:center;text-align:center}
   .main-nav{justify-content:center}
+  .hero-actions{justify-content:center}
+  .social-links{flex-wrap:nowrap;gap:10px}
+  .social-links .btn{flex:1;text-align:center;padding:12px 6px;font-size:.88rem;line-height:1.25}
+  .footer-inner{justify-content:center;text-align:center}
 }
