@@ -1,0 +1,25 @@
+{
+  "name": "Sito a 99€",
+  "short_name": "Sito a 99€",
+  "description": "Il tuo sito vetrina a 99 euro: guide e soluzioni per la tua attività online.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1e7a34",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

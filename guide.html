@@ -30,6 +30,8 @@
 .cerca-risultati span{color:#5a6b64;font-weight:400}
 .cerca-risultati .nessuno{border:none;background:none;color:#5a6b64;font-weight:400;padding:10px 2px}
 </style>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1e7a34">
 </head>
 <body>
 
@@ -251,6 +253,14 @@
   var q0 = new URLSearchParams(location.search).get('q');
   if(q0){ input.value = q0; cerca(); }
 })();
+</script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
 </script>
 </body>
 </html>

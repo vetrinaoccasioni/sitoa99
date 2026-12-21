@@ -14,6 +14,8 @@
   <meta property="og:url" content="https://sitoa99.it/">
   <meta property="og:image" content="https://sitoa99.it/logo.webp">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1e7a34">
 </head>
 <body>
 
@@ -233,5 +235,13 @@
 <a href="https://sitoa99.it/" style="color:#ffb37a">Sito a 99€</a> &middot;
 <a href="https://www.vetrina2027.it/" style="color:#ffb37a">Siti Web &amp; Social Media Manager</a>
 </div>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+</script>
 </body>
 </html>
