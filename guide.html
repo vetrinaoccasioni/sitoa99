@@ -352,7 +352,7 @@
       return parole.every(function(p){ return testo.indexOf(p) !== -1; });
     }).slice(0, 10);
     if(trovati.length === 0){
-      box.innerHTML = '<span class="nessuno">Per questa ricerca non c\'è ancora una guida pronta. Scrivici a <a href="mailto:contatti@vetrina2027.it">contatti@vetrina2027.it</a>: la prepariamo noi.</span>';
+      box.innerHTML = '<span class="nessuno">Per questa ricerca non c\'è ancora una guida pronta. Contattaci con i pulsanti qui sotto: la prepariamo noi.</span>';
       return;
     }
     trovati.forEach(function(d){
