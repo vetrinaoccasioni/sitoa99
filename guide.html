@@ -32,6 +32,15 @@
 </style>
   <link rel="manifest" href="manifest.webmanifest">
   <meta name="theme-color" content="#1e7a34">
+<style>
+/* Chat Falco accanto alla lente — regola 25/12/2026 */
+.cf-slot{display:inline-flex;align-items:center}
+.cf-slot .cf-blocco{margin:0;padding:0;text-align:left}
+.cf-slot .cf-bottone{font-size:14px;padding:11px 18px;white-space:nowrap;width:auto;height:auto;background:#1f9d55;color:#fff;flex:none}
+.cf-slot .cf-nota{display:none}
+#cerca-form{max-width:920px;flex-wrap:wrap;align-items:center}
+@media (max-width:700px){.cf-slot{flex:1 1 100%;justify-content:center;margin-top:4px}}
+</style>
 </head>
 <body>
 
@@ -69,7 +78,7 @@
     <form id="cerca-form" class="cerca-box" action="guide.html" method="get">
       <input type="search" id="cerca-input" name="q" placeholder="Es. scheda doppia, buoni regalo, email nello spam…" aria-label="Cerca la tua soluzione">
       <button type="submit" aria-label="Cerca"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><line x1="16" y1="16" x2="21.5" y2="21.5"></line></svg></button>
-    </form>
+    <span class="cf-slot" id="cf-slot"></span></form>
     <div id="cerca-risultati" class="cerca-risultati"></div>
   </div>
 </section>
@@ -324,6 +333,60 @@
       <li><a href="archivio-fornitori-schede-contatti-alternative.html">Archivio dei fornitori: schede con contatti, tempi e alternative</a></li>
     </ul>
 
+    <h2>Nuove guide — 25 dicembre 2026</h2>
+    <ul class="guide-list">
+      <li><a href="menu-giorno-whatsapp-google-5-minuti.html">Menù del giorno su WhatsApp e scheda Google: aggiornarlo in 5 minuti</a></li>
+      <li><a href="scheda-google-food-truck-bancarelle-tappe.html">Scheda Google per food truck e bancarelle: indirizzo mobile e tappe della settimana</a></li>
+      <li><a href="foto-menu-aggiornate-google-ordini.html">Foto del menù aggiornate su Google: scatti leggibili che portano ordini</a></li>
+      <li><a href="risposte-salvate-tiktok-commenti-veloci.html">Risposte salvate su TikTok: rispondere ai commenti in metà tempo</a></li>
+      <li><a href="serie-video-brevi-4-puntate-fidelizzare.html">Serie di video brevi: 4 puntate collegate che fanno tornare gli spettatori</a></li>
+      <li><a href="musica-reel-copyright-librerie-consentite.html">Musica nei reel senza violare il copyright: le librerie consentite per le attività</a></li>
+      <li><a href="copertina-reel-video-immagine-play.html">Copertina dei reel e dei video: l&#x27;immagine ferma che fa premere play</a></li>
+      <li><a href="sottotitoli-manuali-tiktok-youtube-chiari.html">Sottotitoli manuali su TikTok e YouTube: più chiari e corretti di quelli automatici</a></li>
+      <li><a href="vendere-diretta-tiktok-scaletta-ordini.html">Vendere in diretta su TikTok: scaletta, prezzi a vista e ordini in chat</a></li>
+      <li><a href="profilo-google-professionisti-area-servizio.html">Profilo Google per professionisti senza sede: impostare bene l&#x27;area di servizio</a></li>
+      <li><a href="recensioni-foto-clienti-chiederle-valorizzarle.html">Recensioni con foto dei clienti: come chiederle e valorizzarle</a></li>
+      <li><a href="rispondere-recensioni-domande-dialogo.html">Rispondere alle recensioni facendo una domanda: trasformarle in dialogo</a></li>
+      <li><a href="badge-verifiche-social-significato-ottenerli.html">Badge e verifiche sui social: cosa significano e come richiederli</a></li>
+      <li><a href="account-social-collegati-controllare-accessi.html">Account social collegati: controllare chi ha accesso a Pagina e Instagram</a></li>
+      <li><a href="archivio-contenuti-social-salvare-post-storie.html">Archivio dei contenuti social: salvare post, storie e reel prima che spariscano</a></li>
+      <li><a href="calendario-ricorrenze-locali-post-feste-paese.html">Calendario delle ricorrenze locali: post pronti per feste patronali e sagre di paese</a></li>
+      <li><a href="foto-gruppo-cliente-consenso-post-amici.html">Foto di gruppo col cliente, col consenso: il post che porta gli amici</a></li>
+      <li><a href="listino-whatsapp-varianti-taglie-colori.html">Listino WhatsApp con varianti, taglie e colori: evitare domande ripetute</a></li>
+      <li><a href="follow-up-dopo-consegna-messaggio-cortesia.html">Messaggio di cortesia dopo la consegna: il follow-up che fa tornare il cliente</a></li>
+      <li><a href="promemoria-rinnovo-garanzia-tagliando-messaggi.html">Promemoria di rinnovo garanzia e tagliando: i messaggi programmati che richiamano il cliente</a></li>
+      <li><a href="abbonamento-prova-7-giorni-senza-svendere.html">Abbonamento di prova a 7 giorni: far provare il servizio senza svenderlo</a></li>
+      <li><a href="pagina-prenotazione-eventi-privati-locale.html">Pagina di prenotazione per eventi privati nel tuo locale</a></li>
+      <li><a href="sito-manutenzione-programmata-avviso-contatti.html">Sito in manutenzione programmata: avviso chiaro e contatti sempre attivi</a></li>
+      <li><a href="checkout-veloce-meno-campi-piu-ordini.html">Checkout più veloce: meno campi obbligatori, più ordini completati</a></li>
+      <li><a href="foto-360-telefono-panoramiche-locale.html">Foto a 360 gradi con il solo telefono: panoramiche semplici del locale</a></li>
+      <li><a href="tradurre-storie-reel-turisti-due-lingue.html">Tradurre storie e reel per i turisti: testi brevi in due lingue</a></li>
+      <li><a href="orari-cucina-consegna-separati-sito-schede.html">Orari di cucina, consegne e negozio separati: scriverli bene su sito e schede</a></li>
+      <li><a href="allergeni-ingredienti-online-ristoranti-bar.html">Allergeni e ingredienti online: la scheda chiara per ristoranti, bar e pasticcerie</a></li>
+      <li><a href="programma-punti-parrucchieri-estetiste-scheda.html">Programma punti per parrucchieri ed estetiste: la scheda cliente semplice</a></li>
+      <li><a href="diario-lavori-artigiani-foto-datate-qualita.html">Diario dei lavori per artigiani: foto datate che provano la qualità</a></li>
+      <li><a href="preventivo-foto-annotate-frecce-misure.html">Preventivo con foto annotate: frecce e misure sulle immagini del cliente</a></li>
+      <li><a href="firma-timbro-digitale-preventivi-pdf.html">Firma e timbro digitale sui preventivi PDF: documenti più professionali</a></li>
+      <li><a href="rubrica-contatti-separata-telefono-personale.html">Rubrica dei contatti di lavoro separata dal telefono personale</a></li>
+      <li><a href="secondo-numero-attivita-linea-lavoro-separata.html">Secondo numero per l&#x27;attività: linea di lavoro separata dalla vita privata</a></li>
+      <li><a href="email-dominio-telefono-pc-sincronizzazione.html">Email con il tuo dominio su telefono e PC: sincronizzazione senza doppioni</a></li>
+      <li><a href="controllo-cartella-spam-settimanale-richieste.html">Controllo settimanale della cartella spam: non perdere richieste vere</a></li>
+      <li><a href="email-sollecito-pagamento-gentile-fermo.html">Email di sollecito pagamento gentile ma ferma: il modello in 3 righe</a></li>
+      <li><a href="messaggio-disdetta-cambio-appuntamento-semplice.html">Messaggio per disdetta e cambio appuntamento: farlo semplice per il cliente</a></li>
+      <li><a href="questionario-gradimento-negozio-qr-3-domande.html">Questionario di gradimento in negozio: QR code e 3 sole domande</a></li>
+      <li><a href="bacheca-offerte-vetrina-qr-dinamico-sito.html">Bacheca offerte in vetrina collegata al sito con QR dinamico</a></li>
+      <li><a href="foto-insegna-ingresso-riconoscere-locale.html">Foto di insegna e ingresso: far riconoscere il locale a chi arriva la prima volta</a></li>
+      <li><a href="parcheggio-come-arrivare-pagina-pratica.html">Parcheggio e come arrivare: la pagina pratica che riduce le telefonate</a></li>
+      <li><a href="servizi-accessibili-disabili-famiglie-sito.html">Servizi per disabili e famiglie sul sito: informazioni utili, vere e aggiornate</a></li>
+      <li><a href="animali-ammessi-pet-friendly-comunicare-online.html">Animali ammessi e servizi pet-friendly: comunicarlo bene online</a></li>
+      <li><a href="corsi-brevi-presenza-posti-limitati-attesa.html">Vendere corsi brevi in presenza: pagina, posti limitati e lista d&#x27;attesa</a></li>
+      <li><a href="buono-compleanno-automatico-clienti-registrati.html">Buono di compleanno automatico per i clienti registrati</a></li>
+      <li><a href="recensioni-dopo-eventi-catering-24-ore.html">Raccolta recensioni dopo eventi e catering: il messaggio entro 24 ore</a></li>
+      <li><a href="catalogo-stagionale-pdf-leggero-condividere.html">Catalogo stagionale in PDF leggero da condividere su WhatsApp e sito</a></li>
+      <li><a href="chiusura-inventario-comunicata-online-ordini.html">Chiusura per inventario comunicata online: non perdere ordini e prenotazioni</a></li>
+      <li><a href="piano-b-internet-cade-negozio-offline.html">Piano B quando internet cade in negozio: cassa, ordini e contatti offline</a></li>
+    </ul>
+
     <h2>Tendenze dal web: le ricerche più fatte del 2026</h2>
     <ul class="guide-list">
       <li><a href="spider-man-brand-new-day-uscita.html">Spider-Man: Brand New Day: uscita, cast e cosa sappiamo finora</a></li>
@@ -437,5 +500,10 @@ if ("serviceWorker" in navigator) {
 }
 </script>
 <script data-goatcounter="https://sitoa99.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+/* Chat Falco: sposta il pulsante accanto alla lente — regola 25/12/2026 */
+(function(){var slot=document.getElementById('cf-slot');if(!slot)return;var n=0;var t=setInterval(function(){var b=document.querySelector('.cf-blocco');if(b){slot.appendChild(b);clearInterval(t);}else if(++n>40){clearInterval(t);}},200);})();
+</script>
+<script src="chat-falco.js" defer></script>
 </body>
 </html>
