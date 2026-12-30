@@ -611,8 +611,815 @@ img{-webkit-user-drag:none!important;user-drag:none!important}
       <li><a href="backup-foto-telefono-lavoro-cartella-mese.html">Backup delle foto del telefono di lavoro: una cartella al mese che salva anni di immagini</a></li>
       <li><a href="pagina-metodi-pagamento-accettati-carte-bonifico-rate.html">Pagina dei metodi di pagamento accettati: carte, contanti, bonifico e rate spiegati in anticipo</a></li>
     </ul>
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guide e soluzioni | SitoA99 — Il tuo sito vetrina a 99€</title>
+<meta name="description" content="Guide pratiche e soluzioni per negozi, artigiani e professionisti: Google, social, vendite online, email e strumenti utili, spiegati semplici. Di Gianluca Bisesi, Termini Imerese.">
+<link rel="stylesheet" href="style.css">
+<script src="firebase-config.js"></script>
+  <link rel="icon" type="image/webp" href="logo.webp">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Guide e soluzioni | SitoA99 — Il tuo sito vetrina a 99€">
+  <meta property="og:description" content="Guide pratiche e soluzioni per negozi, artigiani e professionisti: Google, social, vendite online, email e strumenti utili, spiegati semplici.">
+  <meta property="og:url" content="https://sitoa99.it/guide.html">
+  <meta property="og:image" content="https://sitoa99.it/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://sitoa99.it/og-image.png">
+<style>
+.guide-list{list-style:none;padding:0;margin:0 0 34px}
+.guide-list li{padding:9px 0;border-bottom:1px solid #dde5df}
+.guide-list a{color:#075c40;font-weight:600;text-decoration:none}
+.guide-list a:hover{text-decoration:underline}
+.cerca-soluzione{padding-top:10px;padding-bottom:6px}
+.cerca-box{display:flex;gap:8px;max-width:640px;margin:14px 0 6px}
+.cerca-box input{flex:1;padding:14px 18px;font-size:1.05rem;border:2px solid #0b7a55;border-radius:999px;outline:none;font:inherit}
+.cerca-box button{background:#0b7a55;color:#fff;border:none;border-radius:999px;width:52px;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.cerca-box button:hover{background:#075c40}
+.cerca-risultati{max-width:640px}
+.cerca-risultati a,.cerca-risultati span{display:block;padding:10px 14px;border:1px solid #dde5df;border-radius:10px;margin-top:8px;text-decoration:none;color:#075c40;font-weight:600;background:#fff}
+.cerca-risultati a:hover{border-color:#0b7a55}
+.cerca-risultati span{color:#5a6b64;font-weight:400}
+.cerca-risultati .nessuno{border:none;background:none;color:#5a6b64;font-weight:400;padding:10px 2px}
+</style>
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#1e7a34">
+<style>
+/* Chat Falco accanto alla lente — regola 25/12/2026 */
+.cf-slot{display:inline-flex;align-items:center}
+.cf-slot .cf-blocco{margin:0;padding:0;text-align:left}
+.cf-slot .cf-bottone{font-size:14px;padding:11px 18px;white-space:nowrap;width:auto;height:auto;background:#1f9d55;color:#fff;flex:none}
+.cf-slot .cf-nota{display:none}
+#cerca-form{max-width:920px;flex-wrap:wrap;align-items:center}
+@media (max-width:700px){.cf-slot{flex:1 1 100%;justify-content:center;margin-top:4px}}
+</style>
+<style id="protezione-copia">
+/* Protezione contenuti dalla copia (deterrente) */
+html,body{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none!important}
+img{-webkit-user-drag:none!important;user-drag:none!important}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand">
+      <a href="index.html"><img src="logo.webp" alt="Logo SitoA99 — Il tuo sito vetrina a 99€"></a>
+      <div>
+        <span class="brand-name">SitoA99</span>
+        <span class="brand-sub">Il tuo sito vetrina</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="guide.html">Guide e soluzioni</a>
+      <a href="index.html#pacchetti">Pacchetti</a>
+      <a href="index.html#contatti">Contatti</a>
+      <a href="account.html" id="auth-link">Accedi</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero2">
+  <div class="container">
+    <span class="kicker">Guide pratiche gratuite</span>
+    <h1>Guide e soluzioni</h1>
+    <p class="hero-lead">Risposte pratiche, spiegate semplici, ai problemi di ogni giorno di chi ha un negozio, un'attività o una professione: andare oltre le basi su Google, usare le funzioni dei social che nessuno ti ha mostrato, vendere su più canali e lavorare meglio con email e strumenti. Nuove guide ogni giorno.</p>
+  </div>
+</section>
+
+<section class="section cerca-soluzione">
+  <div class="container">
+    <h2>Cerca la tua soluzione</h2>
+    <p class="section-lead">Scrivi cosa stai cercando: ti mostriamo subito la guida giusta.</p>
+    <form id="cerca-form" class="cerca-box" action="guide.html" method="get">
+      <input type="search" id="cerca-input" name="q" placeholder="Es. scheda doppia, buoni regalo, email nello spam…" aria-label="Cerca la tua soluzione">
+      <button type="submit" aria-label="Cerca"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="7"></circle><line x1="16" y1="16" x2="21.5" y2="21.5"></line></svg></button>
+    <span class="cf-slot" id="cf-slot"></span></form>
+    <div id="cerca-risultati" class="cerca-risultati"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Google e mappe: oltre le basi</h2>
+    <ul class="guide-list">
+      <li><a href="web-radio-come-ascoltarla-gratis.html">Web Radio di Gianluca Bisesi: come ascoltarla gratis, palinsesto e app</a></li>
+      <li><a href="web-tv-come-guardarla-gratis.html">Web TV di Gianluca Bisesi: come guardarla gratis, palinsesto e app</a></li>
+      <li><a href="post-su-google-aggiornamenti-scheda.html">Post su Google: gli aggiornamenti gratuiti sulla scheda che quasi nessuno usa</a></li>
+      <li><a href="attributi-scheda-google-scelte.html">Attributi della scheda Google: le informazioni extra che fanno scegliere te</a></li>
+      <li><a href="scheda-google-doppia-duplicata.html">Scheda Google doppia o duplicata: come unirla e non perdere le recensioni</a></li>
+      <li><a href="scheda-google-attivita-a-domicilio.html">Attività a domicilio o senza vetrina: la scheda Google per chi lavora dai clienti</a></li>
+      <li><a href="seconda-sede-schede-google-sito.html">Seconda sede in arrivo: schede Google e sito quando apri un altro punto vendita</a></li>
+      <li><a href="statistiche-scheda-google-mensili.html">Statistiche della scheda Google: cosa guardare ogni mese in 10 minuti</a></li>
+      <li><a href="foto-360-tour-virtuale-locale.html">Foto a 360° e tour virtuale: far entrare i clienti prima che escano di casa</a></li>
+      <li><a href="recensioni-tripadvisor-ristoranti-bb.html">Recensioni su TripAdvisor: guida per ristoranti, B&amp;B e attività turistiche</a></li>
+      <li><a href="cambiare-nome-attivita-online.html">Cambiare nome all'attività: tutti i posti online da aggiornare senza perdere clienti</a></li>
+      <li><a href="chiudere-vendere-attivita-online.html">Chiudere o vendere l'attività: cosa fare di sito, schede e pagine social</a></li>
+    </ul>
+
+    <h2>Social: le funzioni che non stai usando</h2>
+    <ul class="guide-list">
+      <li><a href="bio-instagram-che-vende.html">Bio di Instagram che vende: cosa scrivere in quattro righe</a></li>
+      <li><a href="link-in-bio-pagina-collegamenti.html">Link in bio: una pagina con tutti i tuoi collegamenti</a></li>
+      <li><a href="caroselli-instagram-che-funzionano.html">Caroselli di Instagram: il formato che fa salvare e condividere i post</a></li>
+      <li><a href="post-collaborativi-instagram.html">Post collaborativi su Instagram: pubblicare insieme a un'altra attività</a></li>
+      <li><a href="gruppo-facebook-clienti.html">Creare un gruppo Facebook per i tuoi clienti: quando conviene e come gestirlo</a></li>
+      <li><a href="eventi-facebook-inaugurazioni-serate.html">Eventi Facebook: inaugurazioni, serate e giornate speciali fatte bene</a></li>
+      <li><a href="ruoli-pagina-facebook-collaboratori.html">Ruoli della Pagina Facebook: farti aiutare senza dare la password a nessuno</a></li>
+      <li><a href="meta-business-suite-telefono.html">Meta Business Suite dal telefono: Pagina e Instagram da un'unica app</a></li>
+      <li><a href="programmare-post-social-pilota-automatico.html">Programmare i post dei social: una settimana di contenuti in un'ora</a></li>
+      <li><a href="dirette-facebook-instagram-vendere-dal-vivo.html">Dirette su Facebook e Instagram: presentare prodotti e rispondere dal vivo</a></li>
+    </ul>
+
+    <h2>Vendere online: canali in più</h2>
+    <ul class="guide-list">
+      <li><a href="vendere-facebook-marketplace-negozio.html">Vendere su Facebook Marketplace da negozio: regole e trucchi</a></li>
+      <li><a href="instagram-shopping-taggare-prodotti.html">Instagram Shopping: taggare i prodotti nelle foto e nei reel</a></li>
+      <li><a href="schede-prodotto-gratuite-google.html">Schede prodotto gratuite su Google: comparire quando cercano cosa vendi</a></li>
+      <li><a href="vendere-amazon-ebay-negozio-locale.html">Vendere su Amazon ed eBay: cosa deve sapere un negozio locale prima di iniziare</a></li>
+      <li><a href="buoni-regalo-gift-card-vendere.html">Buoni regalo e gift card: venderli online e in negozio senza complicazioni</a></li>
+      <li><a href="google-ads-attivita-locale-basi.html">Google Ads per attività locali: le basi per non buttare i primi 100 euro</a></li>
+      <li><a href="remarketing-spiegato-semplice.html">Remarketing spiegato semplice: la pubblicità che parla a chi ti ha già visto</a></li>
+      <li><a href="segmentare-clienti-messaggi-diversi.html">Segmentare i clienti: messaggi diversi per chi compra, chi guarda e chi è sparito</a></li>
+      <li><a href="riattivare-clienti-dormienti.html">Riattivare i clienti dormienti: una campagna semplice in 3 messaggi</a></li>
+      <li><a href="cercare-personale-annuncio-online.html">Cercare personale online: scrivere un annuncio di lavoro che porta candidature giuste</a></li>
+    </ul>
+
+    <h2>Email e messaggi: strumenti da professionisti</h2>
+    <ul class="guide-list">
+      <li><a href="firma-email-professionale.html">Firma email professionale: cosa metterci per sembrare un'azienda vera</a></li>
+      <li><a href="risposta-automatica-email-ferie-chiusure.html">Risposta automatica alle email: ferie, chiusure e tempi di attesa senza perdere clienti</a></li>
+      <li><a href="email-nello-spam-come-evitarlo.html">Perché le tue email finiscono nello spam (e come evitarlo)</a></li>
+      <li><a href="oggetto-email-newsletter-aperta.html">Oggetto dell'email: la riga che decide se la tua newsletter viene aperta</a></li>
+      <li><a href="email-di-benvenuto-nuovi-iscritti.html">Email di benvenuto: il primo messaggio per chi si iscrive alla newsletter</a></li>
+      <li><a href="far-crescere-lista-email-iscritti.html">Far crescere la lista email: iscritti veri in negozio e online, senza comprare indirizzi</a></li>
+      <li><a href="liste-broadcast-whatsapp-offerte.html">Liste broadcast di WhatsApp: offerte ai clienti senza gruppi caotici</a></li>
+      <li><a href="canale-whatsapp-attivita-novita.html">Canale WhatsApp dell'attività: cos'è e come usarlo per le novità</a></li>
+      <li><a href="stato-whatsapp-offerte-giorno.html">Stato di WhatsApp: le offerte del giorno che spariscono in 24 ore</a></li>
+      <li><a href="whatsapp-web-computer-negozio.html">WhatsApp Web sul computer del negozio: rispondere ai clienti con la tastiera vera</a></li>
+    </ul>
+
+    <h2>Sito web: pagine e funzioni che mancano</h2>
+    <ul class="guide-list">
+      <li><a href="pagina-chi-siamo-raccontare-attivita.html">Pagina «Chi siamo»: raccontare la tua attività senza sembrare un curriculum</a></li>
+      <li><a href="pagina-faq-sito-domande-frequenti.html">Pagina delle domande frequenti (FAQ): le risposte che ti fanno risparmiare telefonate</a></li>
+      <li><a href="testimonianze-sul-sito-recensioni-clienti.html">Testimonianze sul sito: usare le parole dei clienti senza inventarne nessuna</a></li>
+      <li><a href="blog-attivita-articoli-sito.html">Blog dell'attività: a cosa serve davvero (e quando non serve)</a></li>
+      <li><a href="foto-prodotto-telefono-vendita.html">Foto prodotto con il telefono: far vendere i tuoi articoli online</a></li>
+      <li><a href="chat-sul-sito-visitatori.html">Chat sul sito: rispondere ai visitatori in tempo reale ha senso per te?</a></li>
+      <li><a href="trasferire-dominio-senza-perdere-email.html">Trasferire un dominio (o cambiare sito) senza perdere email e visite</a></li>
+      <li><a href="backup-del-sito-copie-sicurezza.html">Backup del sito: la copia di sicurezza che ti salva il lavoro di anni</a></li>
+      <li><a href="sito-hackerato-segnali-rimedi.html">Sito hackerato: i segnali per accorgersene e i primi passi giusti</a></li>
+      <li><a href="google-search-console-sito.html">Google Search Console: lo strumento gratuito che ti dice come Google vede il tuo sito</a></li>
+    </ul>
+
+    <h2>Strumenti, sicurezza e organizzazione</h2>
+    <ul class="guide-list">
+      <li><a href="intelligenza-artificiale-testi-attivita.html">Intelligenza artificiale per i testi dell'attività: cosa farle fare (e cosa no)</a></li>
+      <li><a href="foto-ai-immagini-attivita-pro-contro.html">Foto create con l'intelligenza artificiale: quando usarle e quando sono un problema</a></li>
+      <li><a href="guardare-concorrenti-online-cosa-copiare.html">Guardare i concorrenti online: cosa osservare, cosa imparare, cosa non copiare mai</a></li>
+      <li><a href="micro-influencer-locali-collaborazioni.html">Micro-influencer locali: collaborazioni piccole che funzionano per le attività del territorio</a></li>
+      <li><a href="giornali-locali-online-visibilita.html">Giornali locali online: come finire nelle notizie della tua zona (senza comprare pubblicità)</a></li>
+      <li><a href="foto-gratuite-licenze-immagini-sito.html">Foto gratuite per il sito: dove trovarle e cosa dicono davvero le licenze</a></li>
+      <li><a href="pec-quando-serve-attivita.html">PEC per l'attività: quando serve davvero e come usarla senza confonderla con l'email normale</a></li>
+      <li><a href="scanner-telefono-documenti-attivita.html">Scanner dal telefono: digitalizzare documenti e scontrini dell'attività senza comprare nulla</a></li>
+      <li><a href="dettatura-vocale-messaggi-testi.html">Dettatura vocale: scrivere messaggi, preventivi e testi parlando (in metà tempo)</a></li>
+      <li><a href="notifiche-telefono-lavoro-senza-distrazioni.html">Notifiche del telefono: far arrivare solo quelle del lavoro (senza perdere quelle dei clienti)</a></li>
+    </ul>
+
+    <h2>Nuove guide — 22 dicembre 2026</h2>
+    <ul class="guide-list">
+      <li><a href="youtube-attivita-locali-primi-video.html">YouTube per attività locali: aprire il canale e pubblicare i primi video utili</a></li>
+      <li><a href="pinterest-negozi-arredamento-moda-food.html">Pinterest per negozi di arredamento, moda e food: bacheche che portano visite</a></li>
+      <li><a href="linkedin-professionisti-locali-contatti.html">LinkedIn per professionisti locali: un profilo che porta contatti di lavoro</a></li>
+      <li><a href="canale-telegram-attivita-avvisi.html">Canale Telegram dell&#x27;attività: avvisi e offerte senza algoritmi</a></li>
+      <li><a href="sondaggi-storie-domande-follower.html">Sondaggi nelle Storie: le domande che fanno rispondere i follower</a></li>
+      <li><a href="vetrina-fisica-qr-code-collegamento-online.html">Vetrina fisica con QR code: collegare il negozio alla tua presenza online</a></li>
+      <li><a href="packaging-biglietto-ringraziamento-acquisto.html">Packaging e biglietto di ringraziamento: farsi ricordare dopo l&#x27;acquisto</a></li>
+      <li><a href="porta-un-amico-passaparola-organizzato.html">Porta un amico: il passaparola organizzato per attività locali</a></li>
+      <li><a href="contest-concorsi-social-regole-chiare.html">Contest e concorsi sui social: premi piccoli e regole chiare</a></li>
+      <li><a href="live-shopping-whatsapp-ordini.html">Live shopping su WhatsApp: presentare un prodotto in diretta e raccogliere ordini</a></li>
+      <li><a href="messaggio-benvenuto-whatsapp-business.html">Messaggio di benvenuto WhatsApp Business: la prima risposta automatica che accoglie</a></li>
+      <li><a href="etichette-whatsapp-ordinare-chat-clienti.html">Etichette WhatsApp: ordinare le chat dei clienti per stato e priorità</a></li>
+      <li><a href="google-drive-attivita-cartelle-condivise.html">Google Drive per l&#x27;attività: cartelle condivise senza caos</a></li>
+      <li><a href="spid-firma-digitale-titolari-pratica.html">SPID e firma digitale per titolari: a cosa servono in pratica ogni giorno</a></li>
+      <li><a href="router-wifi-negozio-sicurezza.html">Router e Wi-Fi del negozio in sicurezza: password, rete ospiti e aggiornamenti</a></li>
+      <li><a href="antivirus-aggiornamenti-pc-negozio-routine.html">Antivirus e aggiornamenti del PC del negozio: la routine mensile semplice</a></li>
+      <li><a href="accessi-dipendenti-account-profili-separati.html">Accessi dei dipendenti agli account: profili separati e revoca rapida</a></li>
+      <li><a href="inventario-foglio-calcolo-magazzino.html">Inventario con un foglio di calcolo: magazzino sotto controllo senza software costosi</a></li>
+      <li><a href="codici-sku-barre-organizzare-prodotti.html">Codici SKU e codici a barre: organizzare i prodotti prima di venderli online</a></li>
+      <li><a href="spedizioni-piccolo-ecommerce-corrieri-imballi.html">Spedizioni per piccoli e-commerce: corrieri, imballi e costi senza sorprese</a></li>
+      <li><a href="politica-resi-cambi-sito-fiducia.html">Politica di resi e cambi sul sito: regole chiare che danno fiducia</a></li>
+      <li><a href="schede-prodotto-che-vendono-online.html">Schede prodotto che vendono: titolo, benefici, foto e domande frequenti</a></li>
+      <li><a href="video-recensione-prodotto-30-secondi.html">Video recensione di un prodotto in 30 secondi: lo script semplice col telefono</a></li>
+      <li><a href="dietro-le-quinte-unboxing-negozio.html">Dietro le quinte e unboxing: contenuti autentici per negozi e laboratori</a></li>
+      <li><a href="newsletter-whatsapp-sms-confronto-attivita.html">Newsletter, WhatsApp o SMS? Confronto onesto per promemoria e offerte</a></li>
+      <li><a href="sms-promemoria-appuntamenti-cosa-scrivere.html">SMS per promemoria e appuntamenti: quando usarli e cosa scrivere</a></li>
+      <li><a href="lista-attesa-riempire-buchi-agenda.html">Lista d&#x27;attesa intelligente: riempire i buchi di agenda con messaggi rapidi</a></li>
+      <li><a href="pagamenti-rateali-negozio-comunicazione.html">Pagamenti rateali in negozio: come comunicarli su sito e social</a></li>
+      <li><a href="preventivi-pdf-telefono-approvazione.html">Preventivi in PDF dal telefono: crearli, inviarli e farli approvare per iscritto</a></li>
+      <li><a href="moduli-contratti-firmati-online-archivio.html">Moduli e contratti firmati online: archivio ordinato cliente per cliente</a></li>
+      <li><a href="listino-b2b-rivenditori-agenti.html">Listino B2B per rivenditori e agenti: PDF aggiornato e area riservata semplice</a></li>
+      <li><a href="vendere-corsi-consulenze-pagina-vendita.html">Vendere corsi e consulenze online: la pagina di vendita semplice che converte</a></li>
+      <li><a href="webinar-presentazioni-online-professionisti.html">Webinar e presentazioni online per professionisti: strumenti base e preparazione</a></li>
+      <li><a href="audiomessaggi-clienti-quando-usarli.html">Audiomessaggi ai clienti: quando sono utili e quando infastidiscono</a></li>
+      <li><a href="tradurre-sito-menu-inglese-priorita.html">Tradurre sito e menù in inglese: cosa tradurre prima per accogliere i turisti</a></li>
+      <li><a href="sito-multilingua-leggero-due-lingue.html">Sito multilingua leggero: le pagine essenziali in due lingue senza rifare tutto</a></li>
+      <li><a href="sottotitoli-testi-alternativi-accessibilita-social.html">Sottotitoli e testi alternativi sui social: video e foto accessibili a tutti</a></li>
+      <li><a href="dirette-youtube-presentazioni-setup-minimo.html">Dirette YouTube per presentazioni e dimostrazioni: il setup minimo che funziona</a></li>
+      <li><a href="google-foto-archivio-video-lavori.html">Google Foto per l&#x27;attività: archiviare i video dei lavori e liberare il telefono</a></li>
+      <li><a href="colori-font-marchio-coerenza-brand.html">Colori e font del tuo marchio: sceglierli una volta e usarli ovunque</a></li>
+      <li><a href="logo-attivita-versioni-sito-social-stampa.html">Logo dell&#x27;attività: le versioni giuste per sito, social, insegna e stampa</a></li>
+      <li><a href="fotografare-piatti-menu-luce-naturale.html">Fotografare i piatti per il menù: luce naturale e telefono, senza food blogger</a></li>
+      <li><a href="menu-digitale-qr-tavolo-senza-ristampe.html">Menù digitale con QR al tavolo: aggiornare piatti e prezzi senza ristampare</a></li>
+      <li><a href="delivery-locale-senza-piattaforme-ordini-diretti.html">Delivery locale senza piattaforme: ordini diretti da sito e WhatsApp</a></li>
+      <li><a href="ordina-online-ritira-in-negozio.html">Ordina online e ritira in negozio: il ritiro in sede che fa risparmiare a tutti</a></li>
+      <li><a href="abbonamenti-pacchetti-servizi-entrate-ricorrenti.html">Abbonamenti e pacchetti di servizi: entrate ricorrenti per saloni, palestre e studi</a></li>
+      <li><a href="comunicato-stampa-fai-da-te-eventi-locali.html">Comunicato stampa fai-da-te: annunciare inaugurazioni ed eventi ai giornali locali</a></li>
+      <li><a href="vendere-subito-vinted-negozio-magazzino.html">Vendere su Subito e Vinted da negozio: svuotare il magazzino senza svendere</a></li>
+      <li><a href="assistenza-post-vendita-whatsapp-fidelizzare.html">Assistenza post-vendita su WhatsApp: garanzie e consigli che fidelizzano</a></li>
+      <li><a href="raccolta-punti-tessera-digitale-wallet.html">Raccolta punti con tessera digitale nel wallet del telefono: come funziona</a></li>
+    </ul>
+
+
+    <h2>Nuove guide — 23 dicembre 2026</h2>
+    <ul class="guide-list">
+      <li><a href="analytics-ga4-piccole-attivita-visite-contatti.html">Google Analytics 4 per piccole attività: leggere visite e contatti in 15 minuti</a></li>
+      <li><a href="instagram-messaggi-vocali-clienti.html">Messaggi vocali su Instagram: quando usarli per rispondere ai clienti senza perdere richieste</a></li>
+      <li><a href="catalogo-whatsapp-foto-prezzi-aggiornato.html">Catalogo WhatsApp sempre aggiornato: foto, prezzi e descrizioni che vendono</a></li>
+      <li><a href="pixel-meta-sito-verifica-funzionamento.html">Pixel di Meta sul sito: cos&#x27;è, a cosa serve e come verificare che funzioni</a></li>
+      <li><a href="calendario-editoriale-30-giorni-negozio.html">Calendario editoriale di 30 giorni per un negozio: idee già pronte da ruotare</a></li>
+      <li><a href="reel-sottotitoli-automatici-senza-audio.html">Reel con sottotitoli automatici: far capire il video anche senza audio</a></li>
+      <li><a href="adesivi-link-storie-prenotazioni-offerte.html">Adesivi link nelle Storie: portare i follower dritti a prenotazioni e offerte</a></li>
+      <li><a href="crm-semplice-foglio-google-clienti.html">CRM semplice con un foglio Google: clienti, scadenze e follow-up senza software</a></li>
+      <li><a href="documenti-cloud-archivio-telefono-pc.html">Fatture e documenti nel cloud: archivio ordinato e accessibile da telefono e PC</a></li>
+      <li><a href="qr-code-aggiornabili-senza-ristampa.html">QR code aggiornabili: cambiare la pagina di arrivo senza ristampare nulla</a></li>
+      <li><a href="prenotazioni-sito-google-calendar-gratuito.html">Prenotazioni dal sito con Google Calendar: il sistema gratuito passo passo</a></li>
+      <li><a href="chatbot-whatsapp-domande-frequenti.html">Chatbot su WhatsApp per le domande frequenti: risposte automatiche utili, non fredde</a></li>
+      <li><a href="automazioni-senza-codice-moduli-email.html">Automazioni senza codice: collegare moduli, email e fogli con strumenti gratuiti</a></li>
+      <li><a href="email-conferma-ordine-appuntamento-automatiche.html">Email di conferma ordine e appuntamento: i messaggi automatici che tranquillizzano</a></li>
+      <li><a href="pagina-offerta-stagionale-landing-richieste.html">Pagina di un&#x27;offerta stagionale: la landing semplice che raccoglie richieste</a></li>
+      <li><a href="test-ab-titoli-pagine-sito.html">Test A/B per titolari: provare due titoli e far decidere ai numeri</a></li>
+      <li><a href="immagini-webp-compressione-sito-veloce.html">Immagini WebP e compressione: sito più veloce senza foto sgranate</a></li>
+      <li><a href="contrasto-leggibilita-colori-sito.html">Contrasto e leggibilità sul sito: colori che si leggono anche al sole</a></li>
+      <li><a href="pagine-locali-quartieri-paesi-vicini.html">Pagine locali per quartieri e paesi vicini: farti trovare dove lavorano i clienti</a></li>
+      <li><a href="messaggi-scheda-google-chat-clienti.html">Messaggi sulla scheda Google: attivare la chat e rispondere in tempo</a></li>
+      <li><a href="youtube-shorts-negozi-60-secondi.html">YouTube Shorts per negozi: video verticali di 60 secondi che portano visite</a></li>
+      <li><a href="tiktok-artigiani-laboratori-mostrare-lavoro.html">TikTok per artigiani e laboratori: mostrare il lavoro, non i balletti</a></li>
+      <li><a href="google-forms-preventivi-domande-ordinate.html">Modulo Google Forms per preventivi: domande giuste e risposte ordinate</a></li>
+      <li><a href="codici-recupero-2fa-account-sicurezza.html">Codici di recupero e 2FA: non restare mai chiuso fuori dai tuoi account</a></li>
+      <li><a href="backup-chat-whatsapp-preventivi-accordi.html">Backup delle chat WhatsApp importanti: salvare preventivi e accordi con i clienti</a></li>
+      <li><a href="recensioni-lingue-straniere-rispondere-turisti.html">Recensioni in altre lingue: rispondere a turisti e clienti stranieri con correttezza</a></li>
+      <li><a href="menu-listino-multilingua-qr-unico.html">Menù e listino in più lingue con QR unico: accogliere i turisti senza confusione</a></li>
+      <li><a href="foto-prima-dopo-scritte-chiare-social.html">Foto prima e dopo con scritte chiare: il formato che convince sui social</a></li>
+      <li><a href="video-testimonianza-cliente-consenso-telefono.html">Video testimonianza di un cliente: domande, consenso e montaggio col telefono</a></li>
+      <li><a href="diretta-evento-negozio-solo-telefono.html">Diretta di un evento in negozio col solo telefono: audio, luce e connessione</a></li>
+      <li><a href="lista-vip-clienti-fedeli-anteprime-offerte.html">Lista VIP dei clienti fedeli: anteprime e offerte riservate che fanno tornare</a></li>
+      <li><a href="codice-amico-referral-clienti-nuovi.html">Codice amico e referral: un incentivo semplice che porta clienti nuovi</a></li>
+      <li><a href="box-abbonamento-negozi-locali-entrate.html">Box e pacchetti in abbonamento per negozi locali: entrate prevedibili ogni mese</a></li>
+      <li><a href="preordini-feste-ricorrenze-senza-caos.html">Preordini per feste e ricorrenze: raccogliere ordini in anticipo senza caos</a></li>
+      <li><a href="etichette-qr-negozio-info-prodotto.html">Etichette con QR in negozio: più informazioni sul prodotto senza cartellini enormi</a></li>
+      <li><a href="assistenza-distanza-clienti-schermo-condiviso.html">Assistenza a distanza ai clienti: guidarli al telefono con schermo condiviso</a></li>
+      <li><a href="regole-social-dipendenti-collaboratori-guida.html">Regole social per dipendenti e collaboratori: la mini-guida da condividere</a></li>
+      <li><a href="sondaggio-dopo-acquisto-tre-domande.html">Sondaggio dopo l&#x27;acquisto: tre domande per capire cosa migliorare davvero</a></li>
+      <li><a href="pagina-ringraziamento-dopo-modulo-contatti.html">Pagina di ringraziamento dopo l&#x27;invio del modulo: non sprecare quel momento</a></li>
+      <li><a href="errori-404-pagine-spostate-redirect.html">Errori 404 e pagine spostate: non perdere chi arriva da un link vecchio</a></li>
+      <li><a href="favicon-icona-sito-riconoscibile.html">Favicon e icona del sito: il piccolo segno che rende il tuo sito riconoscibile</a></li>
+      <li><a href="open-graph-anteprima-condivisione-sito.html">Open Graph: controllare l&#x27;anteprima quando condividi il sito su WhatsApp e Facebook</a></li>
+      <li><a href="mappa-google-sito-pulsante-indicazioni.html">Google Maps dal sito: mappa incorporata corretta e pulsante indicazioni</a></li>
+      <li><a href="orari-speciali-festivi-controllo-unico.html">Orari speciali e festivi su sito e schede: un controllo unico per tutto</a></li>
+      <li><a href="foto-squadra-staff-sito-fiducia.html">Foto di squadra e staff sul sito: presentare le persone crea fiducia</a></li>
+      <li><a href="certificazioni-marchi-garanzie-sito.html">Certificazioni, marchi e garanzie sul sito: mostrarli bene senza esagerare</a></li>
+      <li><a href="area-download-clienti-manuali-listini.html">Area download per clienti: manuali, listini e moduli sempre aggiornati in un posto</a></li>
+      <li><a href="newsletter-mensile-struttura-fissa-2-ore.html">Newsletter mensile in 2 ore: la struttura fissa che si compila in fretta</a></li>
+      <li><a href="recupero-richieste-abbandonate-messaggio-gentile.html">Recupero carrelli e richieste abbandonate: il messaggio gentile che recupera vendite</a></li>
+      <li><a href="statistiche-social-foglio-mensile-5-numeri.html">Statistiche dei social in un foglio mensile: i 5 numeri da guardare davvero</a></li>
+    </ul>
+
+
+    <h2>Nuove guide — 24 dicembre 2026</h2>
+    <ul class="guide-list">
+      <li><a href="coupon-primo-acquisto-crearlo-diffonderlo.html">Coupon per il primo acquisto: crearlo, diffonderlo e contare i risultati</a></li>
+      <li><a href="programma-ambasciatori-clienti-amici.html">Programma ambasciatori: premiare i clienti che ti portano amici</a></li>
+      <li><a href="abbonamento-consumabili-consegne-programmate.html">Vendere in abbonamento i consumabili: ricariche e consegne programmate</a></li>
+      <li><a href="preventivo-videochiamata-sopralluogo-distanza.html">Preventivo in videochiamata: sopralluogo a distanza in 15 minuti</a></li>
+      <li><a href="scheda-prodotto-video-breve-incorporato.html">Scheda prodotto con video breve incorporato: più fiducia, meno resi</a></li>
+      <li><a href="ordini-ricorrenti-whatsapp-messaggio-settimanale.html">Ordini ricorrenti su WhatsApp: il messaggio del lunedì che riempie la settimana</a></li>
+      <li><a href="pagina-lavori-realizzati-casi-reali.html">Pagina dei lavori realizzati: casi reali con foto, tempi e risultati</a></li>
+      <li><a href="garanzia-estesa-assistenza-inclusa-venderla.html">Garanzia estesa e assistenza inclusa: venderla senza pressioni</a></li>
+      <li><a href="listino-dinamico-alta-bassa-stagione.html">Listino dinamico per alta e bassa stagione: aggiornarlo in un giorno</a></li>
+      <li><a href="vendere-tiktok-shop-piccolo-negozio.html">Vendere su TikTok Shop: cosa serve a un piccolo negozio italiano</a></li>
+      <li><a href="reel-confronto-onesto-prodotto-alternativa.html">Reel di confronto onesto: il tuo prodotto contro l&#x27;alternativa economica</a></li>
+      <li><a href="rubrica-consiglio-venerdi-appuntamento-fisso.html">Rubrica «Il consiglio del venerdì»: un appuntamento fisso che crea abitudine</a></li>
+      <li><a href="rispondere-domande-tiktok-video-serie.html">Rispondere alle domande su TikTok con un video: la funzione che crea serie</a></li>
+      <li><a href="pinterest-aziendale-bacheche-stagionali.html">Profilo Pinterest aziendale verificato e bacheche stagionali</a></li>
+      <li><a href="telegram-gruppo-canale-scegliere-avvisi.html">Gruppo Telegram o canale? Scegliere lo strumento giusto per gli avvisi</a></li>
+      <li><a href="sondaggi-canale-whatsapp-votare-novita.html">Sondaggi su WhatsApp canale: far votare i clienti sulle novità</a></li>
+      <li><a href="pagina-lavora-con-noi-sempre-aperta.html">Pagina «Lavora con noi» sempre aperta: candidature anche senza annunci</a></li>
+      <li><a href="referenze-b2b-presentazione-scritta-aziende.html">Referenze B2B: chiedere a un&#x27;azienda cliente una presentazione scritta</a></li>
+      <li><a href="catalogo-agenti-rappresentanti-tablet.html">Catalogo per agenti e rappresentanti: tablet pronto in 10 minuti</a></li>
+      <li><a href="scontrino-fattura-messaggio-dopo-pagamento.html">Fattura e scontrino parlanti: il messaggio dopo il pagamento</a></li>
+      <li><a href="promemoria-manutenzione-programmata-servizio.html">Promemoria manutenzione programmata: il servizio che richiama il cliente</a></li>
+      <li><a href="ricambi-accessori-dopo-installazione-vendita.html">Vendere pezzi di ricambio e accessori dopo l&#x27;installazione</a></li>
+      <li><a href="faq-negozio-cartello-risposte-domande.html">Area FAQ in negozio: il cartello con le risposte alle domande di ogni giorno</a></li>
+      <li><a href="prezzi-trasparenti-servizi-tabella-da-a.html">Prezzi trasparenti per i servizi: la tabella «da… a…» che non spaventa</a></li>
+      <li><a href="foto-titolare-squadra-vetrina-fisica.html">Foto del titolare e della squadra in vetrina fisica: volti veri, più fiducia</a></li>
+      <li><a href="link-pagamento-vendere-distanza.html">Vendere a distanza con link di pagamento: l&#x27;alternativa al bonifico lento</a></li>
+      <li><a href="servizio-express-24-ore-spiegato-prezzato.html">Pacchetto «pronto in 24 ore»: il servizio express spiegato e prezzato</a></li>
+      <li><a href="calendario-scadenze-cliente-foglio-condiviso.html">Calendario delle scadenze del cliente: IVA, revisioni, rinnovi in un foglio</a></li>
+      <li><a href="email-compleanno-clienti-augurio-vantaggio.html">Email di compleanno ai clienti: l&#x27;augurio con un piccolo vantaggio</a></li>
+      <li><a href="newsletter-audio-versione-parlata.html">Newsletter audio: la versione parlata per chi non legge le email</a></li>
+      <li><a href="podcast-breve-attivita-5-minuti-settimana.html">Podcast breve dell&#x27;attività: 5 minuti a settimana dal laboratorio</a></li>
+      <li><a href="rispondere-recensioni-lingua-turisti-traduzione.html">Tradurre le recensioni per i turisti: rispondere nella loro lingua</a></li>
+      <li><a href="pagina-gruppi-comitive-menu-prenotazione.html">Pagina per i gruppi e le comitive: menù, capienza e prenotazione unica</a></li>
+      <li><a href="convenzioni-hotel-strutture-vicine-listino-ospiti.html">Convenzioni con hotel e strutture vicine: il listino per gli ospiti</a></li>
+      <li><a href="vendere-esperienze-laboratorio-degustazione-visita.html">Vendere esperienze: laboratorio, degustazione e visita guidata a pagamento</a></li>
+      <li><a href="gift-card-fisica-elegante-negozio-regalo.html">Gift card fisica elegante: la versione da regalare in negozio</a></li>
+      <li><a href="sconti-categorie-studenti-over65-residenti.html">Sconti per categorie: studenti, over 65 e residenti, regole scritte</a></li>
+      <li><a href="pagina-prima-visita-cosa-aspettarsi.html">Pagina «Prima visita»: cosa aspettarsi arrivando da te la prima volta</a></li>
+      <li><a href="conferma-appuntamento-foto-nome-accoglienza.html">Conferma appuntamento con foto e nome di chi ti accoglierà</a></li>
+      <li><a href="preventivo-foto-obbligatorie-richiesta-guidata.html">Richiesta di preventivo con foto obbligatorie: meno perdite di tempo</a></li>
+      <li><a href="annunci-marketplace-locali-diversi-negozio.html">Vendere su Subito e marketplace locali: annunci diversi dal negozio</a></li>
+      <li><a href="svuota-magazzino-online-settimana-occasioni.html">Svuota-magazzino online: la settimana delle occasioni annunciata prima</a></li>
+      <li><a href="ticket-assistenza-numero-richiesta-semplice.html">Assistenza via ticket semplice: dare un numero a ogni richiesta</a></li>
+      <li><a href="manuale-uso-personalizzato-scheda-lavoro.html">Manuale d&#x27;uso personalizzato: la scheda che lasci dopo ogni lavoro</a></li>
+      <li><a href="diario-foto-cantiere-lavorazione-prossimo-lavoro.html">Foto di cantiere e di lavorazione in corso: il diario che vende il prossimo lavoro</a></li>
+      <li><a href="busta-sigilata-password-emergenze-ufficio.html">Backup delle password nel cassetto: la busta sigillata per le emergenze</a></li>
+      <li><a href="routine-digitale-chiusura-negozio-fine-giornata.html">Spegnere bene a fine giornata: la routine digitale di chiusura negozio</a></li>
+      <li><a href="routine-mattino-10-minuti-presenza-online.html">Accendere bene al mattino: i 10 minuti che impostano la giornata online</a></li>
+      <li><a href="inventario-fotografico-annuale-negozio.html">Inventario fotografico annuale: fotografare tutto il negozio una volta l&#x27;anno</a></li>
+      <li><a href="archivio-fornitori-schede-contatti-alternative.html">Archivio dei fornitori: schede con contatti, tempi e alternative</a></li>
+    </ul>
+
+    <h2>Nuove guide — 25 dicembre 2026</h2>
+    <ul class="guide-list">
+      <li><a href="menu-giorno-whatsapp-google-5-minuti.html">Menù del giorno su WhatsApp e scheda Google: aggiornarlo in 5 minuti</a></li>
+      <li><a href="scheda-google-food-truck-bancarelle-tappe.html">Scheda Google per food truck e bancarelle: indirizzo mobile e tappe della settimana</a></li>
+      <li><a href="foto-menu-aggiornate-google-ordini.html">Foto del menù aggiornate su Google: scatti leggibili che portano ordini</a></li>
+      <li><a href="risposte-salvate-tiktok-commenti-veloci.html">Risposte salvate su TikTok: rispondere ai commenti in metà tempo</a></li>
+      <li><a href="serie-video-brevi-4-puntate-fidelizzare.html">Serie di video brevi: 4 puntate collegate che fanno tornare gli spettatori</a></li>
+      <li><a href="musica-reel-copyright-librerie-consentite.html">Musica nei reel senza violare il copyright: le librerie consentite per le attività</a></li>
+      <li><a href="copertina-reel-video-immagine-play.html">Copertina dei reel e dei video: l&#x27;immagine ferma che fa premere play</a></li>
+      <li><a href="sottotitoli-manuali-tiktok-youtube-chiari.html">Sottotitoli manuali su TikTok e YouTube: più chiari e corretti di quelli automatici</a></li>
+      <li><a href="vendere-diretta-tiktok-scaletta-ordini.html">Vendere in diretta su TikTok: scaletta, prezzi a vista e ordini in chat</a></li>
+      <li><a href="profilo-google-professionisti-area-servizio.html">Profilo Google per professionisti senza sede: impostare bene l&#x27;area di servizio</a></li>
+      <li><a href="recensioni-foto-clienti-chiederle-valorizzarle.html">Recensioni con foto dei clienti: come chiederle e valorizzarle</a></li>
+      <li><a href="rispondere-recensioni-domande-dialogo.html">Rispondere alle recensioni facendo una domanda: trasformarle in dialogo</a></li>
+      <li><a href="badge-verifiche-social-significato-ottenerli.html">Badge e verifiche sui social: cosa significano e come richiederli</a></li>
+      <li><a href="account-social-collegati-controllare-accessi.html">Account social collegati: controllare chi ha accesso a Pagina e Instagram</a></li>
+      <li><a href="archivio-contenuti-social-salvare-post-storie.html">Archivio dei contenuti social: salvare post, storie e reel prima che spariscano</a></li>
+      <li><a href="calendario-ricorrenze-locali-post-feste-paese.html">Calendario delle ricorrenze locali: post pronti per feste patronali e sagre di paese</a></li>
+      <li><a href="foto-gruppo-cliente-consenso-post-amici.html">Foto di gruppo col cliente, col consenso: il post che porta gli amici</a></li>
+      <li><a href="listino-whatsapp-varianti-taglie-colori.html">Listino WhatsApp con varianti, taglie e colori: evitare domande ripetute</a></li>
+      <li><a href="follow-up-dopo-consegna-messaggio-cortesia.html">Messaggio di cortesia dopo la consegna: il follow-up che fa tornare il cliente</a></li>
+      <li><a href="promemoria-rinnovo-garanzia-tagliando-messaggi.html">Promemoria di rinnovo garanzia e tagliando: i messaggi programmati che richiamano il cliente</a></li>
+      <li><a href="abbonamento-prova-7-giorni-senza-svendere.html">Abbonamento di prova a 7 giorni: far provare il servizio senza svenderlo</a></li>
+      <li><a href="pagina-prenotazione-eventi-privati-locale.html">Pagina di prenotazione per eventi privati nel tuo locale</a></li>
+      <li><a href="sito-manutenzione-programmata-avviso-contatti.html">Sito in manutenzione programmata: avviso chiaro e contatti sempre attivi</a></li>
+      <li><a href="checkout-veloce-meno-campi-piu-ordini.html">Checkout più veloce: meno campi obbligatori, più ordini completati</a></li>
+      <li><a href="foto-360-telefono-panoramiche-locale.html">Foto a 360 gradi con il solo telefono: panoramiche semplici del locale</a></li>
+      <li><a href="tradurre-storie-reel-turisti-due-lingue.html">Tradurre storie e reel per i turisti: testi brevi in due lingue</a></li>
+      <li><a href="orari-cucina-consegna-separati-sito-schede.html">Orari di cucina, consegne e negozio separati: scriverli bene su sito e schede</a></li>
+      <li><a href="allergeni-ingredienti-online-ristoranti-bar.html">Allergeni e ingredienti online: la scheda chiara per ristoranti, bar e pasticcerie</a></li>
+      <li><a href="programma-punti-parrucchieri-estetiste-scheda.html">Programma punti per parrucchieri ed estetiste: la scheda cliente semplice</a></li>
+      <li><a href="diario-lavori-artigiani-foto-datate-qualita.html">Diario dei lavori per artigiani: foto datate che provano la qualità</a></li>
+      <li><a href="preventivo-foto-annotate-frecce-misure.html">Preventivo con foto annotate: frecce e misure sulle immagini del cliente</a></li>
+      <li><a href="firma-timbro-digitale-preventivi-pdf.html">Firma e timbro digitale sui preventivi PDF: documenti più professionali</a></li>
+      <li><a href="rubrica-contatti-separata-telefono-personale.html">Rubrica dei contatti di lavoro separata dal telefono personale</a></li>
+      <li><a href="secondo-numero-attivita-linea-lavoro-separata.html">Secondo numero per l&#x27;attività: linea di lavoro separata dalla vita privata</a></li>
+      <li><a href="email-dominio-telefono-pc-sincronizzazione.html">Email con il tuo dominio su telefono e PC: sincronizzazione senza doppioni</a></li>
+      <li><a href="controllo-cartella-spam-settimanale-richieste.html">Controllo settimanale della cartella spam: non perdere richieste vere</a></li>
+      <li><a href="email-sollecito-pagamento-gentile-fermo.html">Email di sollecito pagamento gentile ma ferma: il modello in 3 righe</a></li>
+      <li><a href="messaggio-disdetta-cambio-appuntamento-semplice.html">Messaggio per disdetta e cambio appuntamento: farlo semplice per il cliente</a></li>
+      <li><a href="questionario-gradimento-negozio-qr-3-domande.html">Questionario di gradimento in negozio: QR code e 3 sole domande</a></li>
+      <li><a href="bacheca-offerte-vetrina-qr-dinamico-sito.html">Bacheca offerte in vetrina collegata al sito con QR dinamico</a></li>
+      <li><a href="foto-insegna-ingresso-riconoscere-locale.html">Foto di insegna e ingresso: far riconoscere il locale a chi arriva la prima volta</a></li>
+      <li><a href="parcheggio-come-arrivare-pagina-pratica.html">Parcheggio e come arrivare: la pagina pratica che riduce le telefonate</a></li>
+      <li><a href="servizi-accessibili-disabili-famiglie-sito.html">Servizi per disabili e famiglie sul sito: informazioni utili, vere e aggiornate</a></li>
+      <li><a href="animali-ammessi-pet-friendly-comunicare-online.html">Animali ammessi e servizi pet-friendly: comunicarlo bene online</a></li>
+      <li><a href="corsi-brevi-presenza-posti-limitati-attesa.html">Vendere corsi brevi in presenza: pagina, posti limitati e lista d&#x27;attesa</a></li>
+      <li><a href="buono-compleanno-automatico-clienti-registrati.html">Buono di compleanno automatico per i clienti registrati</a></li>
+      <li><a href="recensioni-dopo-eventi-catering-24-ore.html">Raccolta recensioni dopo eventi e catering: il messaggio entro 24 ore</a></li>
+      <li><a href="catalogo-stagionale-pdf-leggero-condividere.html">Catalogo stagionale in PDF leggero da condividere su WhatsApp e sito</a></li>
+      <li><a href="chiusura-inventario-comunicata-online-ordini.html">Chiusura per inventario comunicata online: non perdere ordini e prenotazioni</a></li>
+      <li><a href="piano-b-internet-cade-negozio-offline.html">Piano B quando internet cade in negozio: cassa, ordini e contatti offline</a></li>
+    </ul>
+
+
+    <h2>Nuove guide — 26 dicembre 2026</h2>
+    <ul class="guide-list">
+      <li><a href="prenotazione-tavoli-whatsapp-conferma-promemoria.html">Prenotazione tavoli via WhatsApp: conferma e promemoria senza telefonate infinite</a></li>
+      <li><a href="schermo-vetrina-offerte-rotazione-aggiornamenti.html">Schermo in vetrina con offerte a rotazione: cosa mostrare e ogni quanto aggiornarlo</a></li>
+      <li><a href="scheda-google-bb-senza-reception-checkin.html">Scheda Google per B&amp;B senza reception: check-in e indicazioni chiare online</a></li>
+      <li><a href="video-faq-60-secondi-domande-ricorrenti.html">Video FAQ di 60 secondi: rispondere una volta alla domanda che senti ogni giorno</a></li>
+      <li><a href="listino-feste-cerimonie-pacchetti-chiari.html">Listino per feste e cerimonie: pacchetti chiari per compleanni e comunioni</a></li>
+      <li><a href="foto-laboratorio-pulito-ordinato-professionalita.html">Foto del laboratorio pulito e ordinato: la prova di professionalità che vende</a></li>
+      <li><a href="messaggio-rientro-ferie-riapertura-novita.html">Messaggio di rientro dalle ferie: riapertura, novità e prime disponibilità</a></li>
+      <li><a href="calendario-saldi-invernali-social-14-giorni.html">Calendario dei saldi invernali sui social: 14 giorni di contenuti senza ripeterti</a></li>
+      <li><a href="pagina-consegne-domicilio-zone-orari-costo.html">Pagina consegne a domicilio in paese: zone, orari e costo scritti bene</a></li>
+      <li><a href="qr-bancone-recensioni-google-posizione-messaggio.html">QR sul bancone per le recensioni Google: posizione e messaggio che funzionano</a></li>
+      <li><a href="preventivo-lavori-domicilio-sopralluogo-24-ore.html">Preventivo per lavori a domicilio: sopralluogo, foto e prezzo scritto in 24 ore</a></li>
+      <li><a href="orari-feste-tutti-canali-checklist-20-minuti.html">Orari di apertura durante le feste su tutti i canali: la checklist in 20 minuti</a></li>
+      <li><a href="foto-nuovi-arrivi-negozio-annuncio-giornata.html">Foto dei nuovi arrivi in negozio: annuncio in giornata con prezzo e disponibilità</a></li>
+      <li><a href="scheda-google-artigiani-senza-negozio-area-lavori.html">Scheda Google per artigiani senza negozio: area, lavori e foto dei cantieri</a></li>
+      <li><a href="risposta-quanto-costa-formula-senza-scappare.html">Risposta tipo per &#x27;quanto costa?&#x27;: la formula che non fa scappare il cliente</a></li>
+      <li><a href="vetrina-capodanno-gennaio-ripartenza-vendite.html">Vetrina di Capodanno e gennaio: dal picco delle feste alla ripartenza</a></li>
+      <li><a href="email-fine-anno-clienti-ringraziamento-invito.html">Email di fine anno ai clienti: ringraziamento, orari e un solo invito chiaro</a></li>
+      <li><a href="inventario-fine-anno-attese-chiare-ordini.html">Inventario di fine anno comunicato ai clienti: attese chiare, ordini salvati</a></li>
+      <li><a href="pagina-buoni-da-spendere-come-usarli.html">Pagina &#x27;Buoni da spendere&#x27;: spiegare ai clienti come usare gift card e coupon ricevuti</a></li>
+      <li><a href="foto-squadra-auguri-scatto-unico-canali.html">Foto di squadra per gli auguri: uno scatto solo, usato bene su tutti i canali</a></li>
+      <li><a href="promemoria-scadenze-servizi-animali-clienti.html">Promemoria vaccini, tagliandi e scadenze per toelettatura e servizi animali</a></li>
+      <li><a href="menu-capodanno-online-prenotazioni-posti-rimasti.html">Menù di Capodanno online: prenotazioni, caparra e posti rimasti in tempo reale</a></li>
+      <li><a href="vendere-prodotti-feste-preordini-ritiro-programmato.html">Vendere panettoni e prodotti delle feste online: preordini con ritiro programmato</a></li>
+      <li><a href="scheda-prodotto-regali-confezione-biglietto-consegna.html">Scheda prodotto per regali: confezione, biglietto e consegna spiegati in 4 righe</a></li>
+      <li><a href="messaggi-feste-fasce-orarie-risposte-salvate.html">Rispondere ai messaggi delle feste senza stress: fasce orarie e risposte salvate</a></li>
+      <li><a href="video-auguri-30-secondi-script-semplice.html">Video di auguri di 30 secondi: script semplice per titolare e squadra</a></li>
+      <li><a href="servizi-gennaio-manutenzioni-controlli-proporre.html">Pagina dei servizi di gennaio: manutenzioni e controlli da proporre a inizio anno</a></li>
+      <li><a href="foto-vendere-gruppi-locali-prezzo-paese.html">Foto per vendere sui gruppi locali: scatto, prezzo e paese nel primo commento</a></li>
+      <li><a href="foto-interni-inverno-scheda-google-luce-calda.html">Google Business: foto degli interni in inverno, luce calda e spazi reali</a></li>
+      <li><a href="listino-2027-nuovi-prezzi-anticipo-fiducia.html">Listino 2027: comunicare i nuovi prezzi con anticipo e senza perdere clienti</a></li>
+      <li><a href="prenotazioni-gruppo-gennaio-cene-compleanni.html">Prenotazioni di gruppo per gennaio: cene aziendali e compleanni fuori picco</a></li>
+      <li><a href="servizi-stagionali-scheda-google-aggiungere-togliere.html">Scheda Google con servizi stagionali: aggiungerli e toglierli al momento giusto</a></li>
+      <li><a href="email-buono-regalo-ricevuto-invito-gennaio.html">Email per chi ha ricevuto un buono regalo: invito a spenderlo entro gennaio</a></li>
+      <li><a href="foto-prima-dopo-fine-anno-nuovi-lavori.html">Foto del prima e dopo di fine anno: chiudere un lavoro e aprirne altri tre</a></li>
+      <li><a href="come-raggiungerci-foto-percorso-ultimi-metri.html">Pagina &#x27;Come raggiungerci&#x27; con foto del percorso: gli ultimi 200 metri chiari</a></li>
+      <li><a href="whatsapp-ordini-gruppo-referente-lista-conferma.html">WhatsApp per ordini di gruppo: un referente, una lista, una conferma</a></li>
+      <li><a href="vetrina-saldi-messaggio-unico-tre-prezzi.html">Vetrina saldi senza cartelli confusi: un messaggio, un colore, tre prezzi</a></li>
+      <li><a href="recensioni-fine-anno-clienti-migliori-privato.html">Recensioni di fine anno: chiedere il bilancio ai clienti migliori in privato</a></li>
+      <li><a href="calendario-contenuti-gennaio-4-rubriche-fisse.html">Calendario contenuti di gennaio: ripartire con 4 rubriche fisse</a></li>
+      <li><a href="scheda-prodotto-tempi-realizzazione-su-misura.html">Scheda prodotto con tempi di realizzazione: gestire attese per lavori su misura</a></li>
+      <li><a href="messaggio-chiusura-straordinaria-maltempo-guasti.html">Messaggio unico per chiusure straordinarie: maltempo, guasti e imprevisti</a></li>
+      <li><a href="foto-profilo-whatsapp-business-logo-locale.html">Foto per il profilo WhatsApp Business: logo leggibile e foto del locale a rotazione</a></li>
+      <li><a href="pagina-disponibilita-settimana-aggiornare-lunedi.html">Pagina delle disponibilità della settimana: aggiornarla il lunedì in 10 minuti</a></li>
+      <li><a href="promemoria-carrello-piccoli-shop-24-ore.html">Email di promemoria carrello per piccoli shop: un messaggio solo, dopo 24 ore</a></li>
+      <li><a href="foto-dettaglio-artigiani-mani-particolari-cura.html">Foto di dettaglio per artigiani: mani al lavoro e particolari che provano la cura</a></li>
+      <li><a href="scheda-google-studi-professionali-prima-visita.html">Scheda Google per studi professionali: servizi, prima visita e tempi di risposta</a></li>
+      <li><a href="vendere-last-minute-capodanno-disponibilita-reali.html">Vendere last minute a Capodanno: disponibilità reali aggiornate due volte al giorno</a></li>
+      <li><a href="pagina-ringraziamento-fine-anno-risultati-invito.html">Pagina ringraziamento di fine anno sul sito: risultati, volti e invito per gennaio</a></li>
+      <li><a href="controllo-fine-mese-30-minuti-allineamento.html">Controllo di fine mese in 30 minuti: sito, scheda e social allineati</a></li>
+      <li><a href="contenuti-epifania-seconda-settimana-gennaio.html">Piano contenuti per l&#x27;Epifania e la seconda settimana di gennaio: chiudere le feste bene</a></li>
+    </ul>
+
+
+    <h2>Nuove guide del 27 dicembre 2026</h2>
+    <ul class="guide-list">
+      <li><a href="prenotazioni-san-valentino-pacchetti-gennaio.html">Prenotazioni per San Valentino: pacchetti e messaggi pronti a gennaio</a></li>
+      <li><a href="listino-pulizie-manutenzioni-inizio-anno.html">Listino pulizie e manutenzioni di inizio anno per casa e negozio</a></li>
+      <li><a href="scheda-google-bb-stagionali-riapertura.html">Scheda Google per bed and breakfast stagionali: riapertura senza errori</a></li>
+      <li><a href="video-presentazione-60-secondi-artigiani.html">Video di presentazione da 60 secondi per artigiani e tecnici</a></li>
+      <li><a href="offerte-studenti-fuori-sede-pacchetti-locali.html">Offerte per studenti universitari fuori sede: pacchetti locali semplici</a></li>
+      <li><a href="calendario-post-febbraio-carnevale-saldi.html">Calendario post di febbraio: carnevale, San Valentino e saldi finali</a></li>
+      <li><a href="chiedere-recensione-dopo-lavoro-domicilio.html">Come chiedere una recensione dopo un lavoro a domicilio</a></li>
+      <li><a href="pagina-servizi-tecnici-prezzi-urgenze.html">Pagina servizi per idraulici, elettricisti e tecnici: prezzi e urgenze</a></li>
+      <li><a href="foto-annunci-affitto-breve-8-scatti.html">Foto per annunci di affitto breve: far capire gli spazi in 8 scatti</a></li>
+      <li><a href="whatsapp-ordini-ricorrenti-panifici-pasticcerie.html">WhatsApp per ordini ricorrenti di panifici e pasticcerie</a></li>
+      <li><a href="google-maps-food-truck-tappe-settimanali.html">Google Maps per food truck e bancarelle: tappe aggiornate ogni settimana</a></li>
+      <li><a href="preventivo-piccole-ristrutturazioni-foto-misure.html">Preventivo per ristrutturazioni piccole: foto, misure e tempi in una pagina</a></li>
+      <li><a href="instagram-fiorai-vivaisti-contenuti-stagionali.html">Instagram per fiorai e vivaisti: contenuti stagionali che vendono</a></li>
+      <li><a href="email-promemoria-controlli-richiami-clienti.html">Email di promemoria per controlli e richiami periodici dei clienti</a></li>
+      <li><a href="sito-associazioni-soci-eventi-tesseramento.html">Sito per associazioni e circoli: soci, eventi e tesseramento online</a></li>
+      <li><a href="abbonamenti-lavanderia-stireria-famiglie.html">Vendere abbonamenti di lavanderia e stireria alle famiglie del quartiere</a></li>
+      <li><a href="schede-prodotto-miele-olio-conserve-origine.html">Schede prodotto per miele, olio e conserve: origine e uso in cucina</a></li>
+      <li><a href="diretta-domande-risposte-mensile-professionisti.html">Diretta di domande e risposte una volta al mese per professionisti</a></li>
+      <li><a href="pagina-prezzi-palestre-corsi-confronto.html">Pagina prezzi per palestre e corsi: abbonamenti confrontabili a colpo d&#x27;occhio</a></li>
+      <li><a href="foto-descrizioni-menu-degustazione-weekend.html">Foto e descrizioni per menu degustazione e piatti speciali del weekend</a></li>
+      <li><a href="recuperare-clienti-offerta-rientro.html">Recuperare clienti che non prenotano da mesi con un&#x27;offerta di rientro</a></li>
+      <li><a href="organizzare-foto-lavori-cartelle-condivise-cliente.html">Organizzare le foto dei lavori in cartelle condivise con il cliente</a></li>
+      <li><a href="listino-noleggio-attrezzature-privati-imprese.html">Listino per noleggio attrezzature a privati e piccole imprese</a></li>
+      <li><a href="contenuti-negozi-animali-consigli-servizi.html">Contenuti per negozi di animali: consigli stagionali e servizi in negozio</a></li>
+      <li><a href="pagina-prenotazione-visite-consulenze-gratuite.html">Creare una pagina di prenotazione per visite e consulenze gratuite</a></li>
+      <li><a href="presentare-tempi-consegna-senza-perdere-ordini.html">Come presentare i tempi di consegna senza perdere ordini</a></li>
+      <li><a href="social-bb-diario-ospiti-territorio.html">Social per bed and breakfast: diario degli ospiti e del territorio</a></li>
+      <li><a href="scheda-google-studi-medici-informazioni-chiare.html">Scheda Google per studi medici e dentisti: informazioni senza promesse</a></li>
+      <li><a href="vendere-corsi-presenza-cucina-lingue-musica.html">Vendere corsi in presenza di cucina, lingue e musica nella tua città</a></li>
+      <li><a href="aggiornare-sito-dopo-feste-offerte-scadute.html">Aggiornare il sito dopo le feste: rimuovere offerte scadute in 20 minuti</a></li>
+      <li><a href="foto-vetrine-saldi-prezzi-leggibili.html">Foto per vetrine di saldi: prezzi leggibili anche da lontano</a></li>
+      <li><a href="messaggi-lista-attesa-posto-libero.html">Messaggi per clienti in lista d&#x27;attesa quando si libera un posto</a></li>
+      <li><a href="pagina-servizi-domicilio-anziani-famiglie.html">Pagina per servizi a domicilio anziani e famiglie: fiducia e contatti semplici</a></li>
+      <li><a href="catalogo-agenti-telefono-aggiornato.html">Catalogo sul telefono per agenti e rappresentanti sempre aggiornato</a></li>
+      <li><a href="domande-clienti-contenuti-per-un-mese.html">Usare le domande dei clienti per creare contenuti per un mese</a></li>
+      <li><a href="offerte-combinate-attivita-vicine-quartiere.html">Offerte combinate tra attività vicine: pacchetti di quartiere che funzionano</a></li>
+      <li><a href="pagina-stagione-estiva-preparata-primavera.html">Preparare la pagina per la stagione estiva già a primavera</a></li>
+      <li><a href="foto-squadra-piccole-imprese-presentarsi.html">Foto di squadra per piccole imprese: presentarsi senza foto finte</a></li>
+      <li><a href="richieste-fuori-orario-risposte-clienti.html">Gestione delle richieste fuori orario: risposte che non perdono il cliente</a></li>
+      <li><a href="modulo-preventivo-matrimoni-eventi-privati.html">Creare un modulo di preventivo per matrimoni ed eventi privati</a></li>
+      <li><a href="pagina-garanzie-assistenza-post-vendita.html">Presentare garanzie e assistenza post vendita in una pagina dedicata</a></li>
+      <li><a href="contenuti-elettronica-usata-ricondizionata.html">Contenuti per negozi di elettronica usata e ricondizionata garantita</a></li>
+      <li><a href="giornata-porte-aperte-locale-organizzazione.html">Come organizzare una giornata di porte aperte nel tuo locale</a></li>
+      <li><a href="scheda-servizi-su-misura-tempi-acconto-revisioni.html">Scheda prodotto per servizi su misura: tempi, acconto e revisioni incluse</a></li>
+      <li><a href="sondaggi-storie-scegliere-prodotti-orari.html">Usare i sondaggi nelle storie per scegliere prodotti e orari</a></li>
+      <li><a href="pagina-benvenuto-iscritti-newsletter-regalo.html">Pagina di benvenuto per nuovi iscritti alla newsletter con regalo utile</a></li>
+      <li><a href="organizzare-consegne-domicilio-zone-fasce.html">Organizzare le consegne a domicilio in zone e fasce orarie chiare</a></li>
+      <li><a href="pagina-lavori-realizzati-impresa-edile.html">Foto e testi per la pagina dei lavori realizzati di un&#x27;impresa edile</a></li>
+      <li><a href="promuovere-lezioni-private-ripetizioni-zona.html">Promuovere lezioni private e ripetizioni online nella tua zona</a></li>
+      <li><a href="rubrica-settimanale-social-mantenerla-tre-mesi.html">Creare una rubrica settimanale sui social e mantenerla per tre mesi</a></li>
+      <li><a href="foto-auguri-capodanno-gruppo-canali.html">Capodanno in negozio: foto di gruppo e auguri in un unico scatto per tutti i canali</a></li>
+      <li><a href="listino-gennaio-aggiornato-un-pomeriggio.html">Listino di gennaio aggiornato in un pomeriggio: prezzi, foto e pagine da toccare</a></li>
+      <li><a href="saldi-invernali-pagina-scadenze-disponibilita.html">Saldi invernali online: pagina dedicata con scadenze e disponibilità reali</a></li>
+      <li><a href="inventario-inizio-anno-chiusura-ordini.html">Inventario di inizio anno comunicato ai clienti: chiusure brevi senza perdere ordini</a></li>
+      <li><a href="calendario-social-gennaio-12-post-ripartenza.html">Calendario social di gennaio: 12 post pronti per ripartire dopo le feste</a></li>
+      <li><a href="email-rientro-dopo-feste-dialogo-clienti.html">Email di rientro dopo le feste: riaprire il dialogo senza sconti a tutti i costi</a></li>
+      <li><a href="foto-interni-inverno-luce-calda-scheda.html">Foto dell&#x27;interno in inverno: luce calda e ordine per scheda Google e sito</a></li>
+      <li><a href="messaggi-lista-attesa-gennaio-buchi-agenda.html">Messaggi per la lista d&#x27;attesa di gennaio: riempire i primi buchi dell&#x27;anno</a></li>
+      <li><a href="servizi-gennaio-manutenzioni-controlli-pagina.html">Pagina dei servizi di gennaio: manutenzioni e controlli da proporre per primi</a></li>
+      <li><a href="recensioni-fine-anno-ringraziare-clienti-migliori.html">Recensioni di fine anno: ringraziare in privato i clienti migliori e imparare dai voti bassi</a></li>
+      <li><a href="vetrina-gennaio-dopo-saldi-tre-prezzi.html">Vetrina di gennaio dopo i saldi: messaggio unico e tre prezzi leggibili</a></li>
+      <li><a href="prenotazioni-gruppo-gennaio-conferma-semplice.html">Prenotazioni di gruppo a gennaio: cene e compleanni con conferma semplice</a></li>
+      <li><a href="scheda-google-bb-stagionali-riapertura-primavera.html">Scheda Google per B&amp;B stagionali: preparare la riapertura primaverile già a gennaio</a></li>
+      <li><a href="contenuti-negozi-animali-consigli-servizi-stagionali.html">Contenuti per negozi di animali: consigli stagionali e servizi da ricordare</a></li>
+      <li><a href="foto-annunci-affitto-breve-8-scatti-prenotazioni.html">Foto per annunci di affitto breve: gli 8 scatti che fanno prenotare</a></li>
+      <li><a href="promemoria-controlli-richiami-calendario-clienti.html">Promemoria per controlli e richiami dei clienti: il calendario che lavora da solo</a></li>
+      <li><a href="pagina-servizi-domicilio-anziani-famiglie-fiducia.html">Pagina per servizi a domicilio per anziani e famiglie: fiducia e chiarezza</a></li>
+      <li><a href="catalogo-stagionale-pdf-leggero-whatsapp.html">Catalogo stagionale in PDF leggero: crearlo e condividerlo su WhatsApp</a></li>
+      <li><a href="domande-clienti-dicembre-contenuti-gennaio.html">Domande dei clienti di dicembre: trasformarle nei contenuti di gennaio</a></li>
+      <li><a href="orari-feste-checklist-20-minuti-canali.html">Orari delle feste su tutti i canali: la checklist di 20 minuti che evita clienti alla porta chiusa</a></li>
+      <li><a href="foto-nuovi-arrivi-negozio-annuncio-attesa.html">Foto di nuovi arrivi in negozio: l&#x27;annuncio del giorno che crea attesa</a></li>
+      <li><a href="messaggio-disdetta-cambio-appuntamento-testo.html">Messaggio di disdetta e cambio appuntamento: il testo semplice che evita malintesi</a></li>
+      <li><a href="scheda-google-studi-medici-informazioni-chiare-pratica.html">Scheda Google per studi medici e sanitari: informazioni chiare senza promesse vietate</a></li>
+      <li><a href="vendere-rimanenze-feste-preordini-ritiro.html">Vendere le rimanenze delle feste: preordini e ritiro programmato senza svendere</a></li>
+      <li><a href="foto-laboratorio-pulito-ordine-professionalita.html">Foto del laboratorio pulito e in ordine: la prova fotografica della professionalità</a></li>
+      <li><a href="buono-compleanno-automatico-clienti-registrati-pratica.html">Buono compleanno automatico per i clienti registrati: piccolo gesto, grande ritorno</a></li>
+      <li><a href="pagina-disponibilita-settimana-aggiornare-lunedi-pratica.html">Pagina delle disponibilità della settimana: aggiornarla ogni lunedì in 10 minuti</a></li>
+      <li><a href="contenuti-elettronica-usata-ricondizionata-garanzie.html">Contenuti per elettronica usata e ricondizionata: garanzie e prove in video</a></li>
+      <li><a href="qr-bancone-recensioni-posizione-messaggio.html">QR al bancone per le recensioni: posizione e messaggio che funzionano</a></li>
+      <li><a href="foto-descrizioni-menu-degustazione-weekend-pratica.html">Foto e descrizioni per menù degustazione e weekend speciali</a></li>
+      <li><a href="organizzare-foto-lavori-cartelle-condivise-cliente-pratica.html">Organizzare le foto dei lavori in cartelle condivise col cliente</a></li>
+      <li><a href="scheda-google-artigiani-senza-negozio-area-cantieri.html">Scheda Google per artigiani senza negozio: area di lavoro e foto dei cantieri</a></li>
+      <li><a href="email-buono-regalo-ricevuto-invito-gennaio-pratica.html">Email con buono regalo ricevuto: l&#x27;invito a usarlo entro gennaio</a></li>
+      <li><a href="schermo-vetrina-offerte-rotazione-telefono.html">Schermo in vetrina con offerte a rotazione: aggiornarlo dal telefono</a></li>
+      <li><a href="pagina-prenotazione-visite-consulenze-filtrate.html">Pagina di prenotazione per visite e consulenze gratuite: filtrare le richieste serie</a></li>
+      <li><a href="foto-insegna-ingresso-riconoscere-locale-prima-volta.html">Foto dell&#x27;insegna e dell&#x27;ingresso: far riconoscere il locale da chi arriva la prima volta</a></li>
+      <li><a href="listino-feste-cerimonie-pacchetti-chiari-pratica.html">Listino per feste e cerimonie: pacchetti chiari per comunioni, cresime e lauree</a></li>
+      <li><a href="messaggi-feste-fasce-orarie-risposte-salvate-pratica.html">Messaggi per le feste con fasce orarie: risposte salvate per non impazzire</a></li>
+      <li><a href="preventivo-piccole-ristrutturazioni-foto-misure-tempi.html">Preventivo per piccole ristrutturazioni: foto, misure e tempi in un documento unico</a></li>
+      <li><a href="foto-dettaglio-artigiani-mani-particolari-cura-pratica.html">Foto di dettaglio per artigiani: mani al lavoro e particolari che raccontano la cura</a></li>
+      <li><a href="pagina-prezzi-palestre-corsi-confronto-abbonamenti.html">Pagina dei prezzi per palestre e corsi: confronto chiaro tra abbonamenti</a></li>
+      <li><a href="contenuti-epifania-seconda-settimana-gennaio-pratica.html">Contenuti per l&#x27;Epifania e la seconda settimana di gennaio: chiudere le feste bene</a></li>
+      <li><a href="scheda-prodotto-regali-confezione-biglietto-consegna-pratica.html">Scheda prodotto per regali: confezione, biglietto e consegna spiegati in scheda</a></li>
+      <li><a href="promemoria-scadenze-servizi-animali-vaccini.html">Promemoria scadenze per servizi agli animali: vaccini, trattamenti e toelettatura</a></li>
+      <li><a href="foto-vendere-gruppi-locali-prezzo-paese-primo-scatto.html">Foto per vendere nei gruppi locali: prezzo e paese nel primo scatto</a></li>
+      <li><a href="come-raggiungerci-foto-percorso-ultimi-metri-pratica.html">Pagina «Come raggiungerci» con foto del percorso: gli ultimi 100 metri senza telefonate</a></li>
+      <li><a href="corsi-brevi-presenza-posti-limitati-iscrizione-attesa.html">Corsi brevi in presenza con posti limitati: pagina di iscrizione e lista d&#x27;attesa</a></li>
+      <li><a href="aggiornare-sito-dopo-feste-togliere-offerte-scadute.html">Aggiornare il sito dopo le feste: togliere offerte scadute e banner vecchi entro il 7 gennaio</a></li>
+      <li><a href="questionario-gradimento-negozio-qr-tre-domande-cassa.html">Questionario di gradimento in negozio con QR: tre domande alla cassa</a></li>
+      <li><a href="video-auguri-30-secondi-script-titolare-squadra.html">Video di auguri di 30 secondi: lo script semplice per titolare e squadra</a></li>
+    </ul>
+
+    <h2>Nuove guide — 29 dicembre 2026</h2>
+    <ul class="guide-list">
+      <li><a href="prenotazione-tavolo-whatsapp-conferma-due-messaggi.html">Prenotazione tavolo su WhatsApp: conferma in due messaggi senza telefonate</a></li>
+      <li><a href="menu-digitale-qr-tavolo-aggiornare-prezzi-piatti.html">Menù digitale con QR sul tavolo: aggiornare prezzi e piatti in 5 minuti</a></li>
+      <li><a href="orari-speciali-gennaio-scheda-google-saldi-inventari.html">Orari speciali di gennaio sulla scheda Google: saldi, inventari e chiusure straordinarie</a></li>
+      <li><a href="preventivo-da-vocale-whatsapp-testo-chiaro.html">Preventivo parlato: trasformare un vocale WhatsApp in un testo chiaro da inviare</a></li>
+      <li><a href="pagina-servizi-estetiste-parrucchieri-durata-prezzo.html">Pagina dei servizi per estetiste e parrucchieri: durata, prezzo e per chi è adatto</a></li>
+      <li><a href="foto-prima-dopo-ristrutturazione-bagno-inquadratura.html">Foto del prima e dopo per ristrutturazioni bagno: stessa inquadratura, luce uguale</a></li>
+      <li><a href="video-piatto-del-giorno-20-secondi-banco-tavola.html">Video breve del piatto del giorno: 20 secondi dal banco alla tavola</a></li>
+      <li><a href="scheda-google-bb-piccoli-colazione-parcheggio-checkin.html">Scheda Google per Bed and Breakfast piccoli: colazione, parcheggio e check-in spiegati</a></li>
+      <li><a href="listino-assistenza-elettrodomestici-uscita-diagnosi-trasparenza.html">Listino ricambi e assistenza per elettrodomestici: trasparenza che evita contestazioni</a></li>
+      <li><a href="pagina-lavora-con-noi-piccole-attivita-candidature-ordinate.html">Pagina «Lavora con noi» per piccole attività: candidature ordinate senza email sparse</a></li>
+      <li><a href="promemoria-manutenzione-caldaia-climatizzatori-messaggio-annuale.html">Promemoria manutenzione caldaia e climatizzatori: il messaggio annuale che porta lavoro</a></li>
+      <li><a href="foto-annunci-auto-usate-12-scatti-domande.html">Foto per annunci di auto usate: 12 scatti che rispondono alle domande prima delle chiamate</a></li>
+      <li><a href="pagina-benvenuto-nuovi-follower-da-dove-iniziare.html">Pagina di benvenuto per nuovi follower: chi sei, cosa fai, da dove iniziare</a></li>
+      <li><a href="calendario-corsi-lezioni-gennaio-posti-rimasti-lunedi.html">Calendario corsi e lezioni di gennaio: posti rimasti aggiornati ogni lunedì</a></li>
+      <li><a href="email-conferma-iscrizione-corso-cosa-portare-arrivare.html">Email di conferma iscrizione a un corso: cosa serve portare e come arrivare</a></li>
+      <li><a href="ordini-pasticceria-su-misura-whatsapp-acconto-ritiro.html">WhatsApp per ordini di pasticceria su misura: foto di riferimento, acconto e ritiro</a></li>
+      <li><a href="scheda-prodotto-olio-prodotti-tipici-formato-annata-spedizione.html">Scheda prodotto per olio e prodotti tipici locali: formato, annata e spedizione spiegati</a></li>
+      <li><a href="pagina-faq-studi-medici-dentistici-prima-visita-documenti.html">Pagina FAQ per studi dentistici e medici: costi prima visita, tempi e documenti</a></li>
+      <li><a href="foto-insegna-luminosa-sera-trovare-locale-buio.html">Foto dell&#x27;insegna luminosa di sera: far trovare il locale anche al buio</a></li>
+      <li><a href="promozioni-rientro-gennaio-scuola-ufficio-servizi-utili.html">Promozioni per il rientro a scuola e in ufficio di gennaio: servizi utili, non sconti a caso</a></li>
+      <li><a href="modulo-preventivo-serramenti-foto-finestre-misure.html">Modulo di richiesta preventivo per serramenti e infissi: misure indicative e foto delle finestre</a></li>
+      <li><a href="pagina-tempi-consegna-ecommerce-locale-ordini-entro-12.html">Pagina dei tempi di consegna per e-commerce locali: ordini entro le 12, consegna domani</a></li>
+      <li><a href="storie-evidenza-instagram-servizi-stagionali-copertine-ordine.html">Storie in evidenza di Instagram per servizi stagionali: copertine e ordine che guidano</a></li>
+      <li><a href="risposte-salvate-domande-resi-regola-gentile.html">Risposte salvate per le domande sui resi: tono gentile e regola scritta una volta sola</a></li>
+      <li><a href="scheda-google-palestre-piccole-prova-orari-corsi.html">Scheda Google per palestre piccole: prova gratuita, orari corsi e spogliatoi in foto</a></li>
+      <li><a href="pagina-dove-parcheggiare-centro-mappa-alternative.html">Pagina «Dove parcheggiare» per attività in centro: mappa semplice e alternative vicine</a></li>
+      <li><a href="video-presentazione-artigiano-45-secondi-laboratorio.html">Video di presentazione dell&#x27;artigiano: 45 secondi in laboratorio con le mani al lavoro</a></li>
+      <li><a href="email-preventivi-scaduti-promemoria-15-giorni.html">Email per preventivi scaduti: il promemoria gentile a 15 giorni che riapre la trattativa</a></li>
+      <li><a href="catalogo-whatsapp-fioristi-composizioni-ricorrenza-preavviso.html">Catalogo WhatsApp per fioristi: composizioni per ricorrenza con prezzo e preavviso</a></li>
+      <li><a href="pagina-pacchetti-manutenzione-incluso-escluso.html">Pagina dei pacchetti manutenzione per caldaie, cancelli e impianti: cosa è incluso davvero</a></li>
+      <li><a href="foto-menu-pizzeria-asporto-nome-ingredienti-prezzo.html">Foto per il menù di una pizzeria da asporto: ogni pizza con nome, ingredienti e prezzo leggibili</a></li>
+      <li><a href="scheda-google-agenzie-immobiliari-zone-tempi-vendita.html">Scheda Google per agenzie immobiliari locali: zone servite e tempi di vendita dichiarati</a></li>
+      <li><a href="pagina-iscrizione-newsletter-locale-vantaggio-frequenza.html">Pagina di iscrizione a una newsletter locale: un vantaggio concreto e frequenza dichiarata</a></li>
+      <li><a href="messaggi-conferma-servizi-domicilio-tecnico-fascia-oraria.html">Messaggi di conferma per servizi a domicilio: fascia oraria, nome del tecnico e cosa preparare</a></li>
+      <li><a href="foto-banco-macelleria-pescheria-freschezza-visibile.html">Foto del banco macelleria e pescheria: freschezza visibile senza effetti speciali</a></li>
+      <li><a href="pagina-corsi-online-attivita-locale-programma-attestato.html">Pagina dei corsi online di un&#x27;attività locale: programma, lezioni e attestato spiegati</a></li>
+      <li><a href="stato-whatsapp-saldi-gennaio-prodotto-giorno-pezzi.html">Stato WhatsApp per saldi di gennaio: un prodotto al giorno con prezzo e pezzi disponibili</a></li>
+      <li><a href="scheda-google-parrucchieri-listino-foto-tempi-taglio-colore.html">Scheda Google per parrucchieri: listino servizi in foto e tempi medi per taglio e colore</a></li>
+      <li><a href="pagina-gift-card-dopo-feste-visita-gennaio.html">Pagina «Gift card dopo le feste»: convertire i buoni ricevuti in una visita a gennaio</a></li>
+      <li><a href="video-recensione-cliente-negozio-30-secondi-consenso.html">Video recensione del cliente in negozio: 30 secondi, consenso e domande semplici</a></li>
+      <li><a href="email-gennaio-clienti-anno-scorso-tre-servizi-ripartire.html">Email di gennaio per clienti dell&#x27;anno scorso: tre servizi utili per ripartire, senza sconti</a></li>
+      <li><a href="modulo-contatti-sito-scelta-motivo-risposte-veloci.html">Modulo contatti del sito con scelta del motivo: preventivo, prenotazione o informazione</a></li>
+      <li><a href="foto-vetrina-gennaio-dopo-saldi-messaggio-unico.html">Foto della vetrina di gennaio dopo i saldi: meno prodotti, messaggio unico e prezzo guida</a></li>
+      <li><a href="scheda-google-negozi-galleria-commerciale-piano-orari-centro.html">Scheda Google per ottici e centri estetici in galleria commerciale: piano, negozio vicino e orari del centro</a></li>
+      <li><a href="pagina-prodotti-piu-richiesti-mese-classifica-foto.html">Pagina dei prodotti più richiesti del mese: classifica breve aggiornata con foto reali</a></li>
+      <li><a href="promemoria-appuntamento-due-messaggi-sera-mattina.html">Promemoria appuntamento per clienti distratti: due messaggi, uno la sera prima e uno la mattina</a></li>
+      <li><a href="foto-ricette-negozio-alimentare-ingredienti-dosi.html">Foto per ricette e preparazioni in negozio alimentare: ingredienti in ordine e dosi visibili</a></li>
+      <li><a href="pagina-consulenza-gratuita-20-minuti-regole-posti.html">Pagina «Prenota una consulenza gratuita di 20 minuti»: regole chiare e posti limitati veri</a></li>
+      <li><a href="backup-foto-telefono-lavoro-cartella-mese.html">Backup delle foto del telefono di lavoro: una cartella al mese che salva anni di immagini</a></li>
+      <li><a href="pagina-metodi-pagamento-accettati-carte-bonifico-rate.html">Pagina dei metodi di pagamento accettati: carte, contanti, bonifico e rate spiegati in anticipo</a></li>
+      <li><a href="orari-gennaio-settimana-corta-giorni-speciali-sito.html">Orari di gennaio sul sito: settimana corta e giorni speciali senza confondere i clienti</a></li>
+      <li><a href="listino-servizi-2027-pagina-sola-aggiornare-gennaio.html">Listino servizi 2027 in una pagina sola: cosa aggiornare prima di gennaio</a></li>
+      <li><a href="messaggio-rientro-dopo-feste-clienti-mesi-silenzio.html">Messaggio di rientro dopo le feste per i clienti che non senti da mesi</a></li>
+      <li><a href="foto-vetrina-gennaio-senza-saldi-ripartenza.html">Foto della vetrina di gennaio senza saldi: il messaggio di ripartenza</a></li>
+      <li><a href="scheda-google-studi-medici-dentisti-prima-visita.html">Scheda Google per studi medici e dentisti: servizi, tempi e prima visita</a></li>
+      <li><a href="pagina-consegne-domicilio-paese-zone-orari-minimo.html">Pagina per le consegne a domicilio in paese: zone, orari e ordine minimo</a></li>
+      <li><a href="video-breve-prodotto-piu-venduto-20-secondi-tre-domande.html">Video breve del prodotto più venduto: 20 secondi che rispondono a tre domande</a></li>
+      <li><a href="risposte-salvate-resi-dopo-natale-gentili-chiare.html">Risposte salvate per i resi dopo Natale: gentili, chiare e uguali per tutti</a></li>
+      <li><a href="calendario-contenuti-gennaio-parrucchieri-colore-taglio-cura.html">Calendario dei contenuti di gennaio per parrucchieri: colore, taglio e cura a casa</a></li>
+      <li><a href="email-clienti-dicembre-acquisto-natalizio-ritorno-febbraio.html">Email ai clienti di dicembre: trasformare un acquisto natalizio in ritorno a febbraio</a></li>
+      <li><a href="pagina-candidature-lavoro-piccole-attivita-modulo-ordinato.html">Pagina per raccogliere candidature di lavoro: un modulo unico per piccole attività</a></li>
+      <li><a href="foto-annunci-affitto-lungo-stanze-luce-giusta.html">Foto per annunci di affitto lungo: le stanze in ordine e la luce giusta</a></li>
+      <li><a href="scheda-google-palestre-gennaio-prova-gratuita-spiegata.html">Scheda Google per palestre a gennaio: prova gratuita spiegata senza equivoci</a></li>
+      <li><a href="promemoria-rinnovi-scadenze-clienti-servizio-fidelizza.html">Promemoria rinnovi e scadenze per i clienti: un servizio che fidelizza</a></li>
+      <li><a href="pagina-tempi-attesa-lavori-su-misura-aspettative-oneste.html">Pagina dei tempi di attesa per lavori su misura: aspettative oneste</a></li>
+      <li><a href="storie-instagram-menu-weekend-tre-schermate-prenotazioni.html">Storie Instagram per il menu del weekend: tre schermate che portano prenotazioni</a></li>
+      <li><a href="controllare-link-rotti-sito-20-minuti-inizio-anno.html">Controllare i link rotti del sito in 20 minuti: la verifica di inizio anno</a></li>
+      <li><a href="foto-laboratorio-inizio-turno-ordine-sicurezza-scatto.html">Foto del laboratorio a inizio turno: ordine e sicurezza raccontati in uno scatto</a></li>
+      <li><a href="pagina-gruppi-comitive-menu-fisso-caparra-conferma.html">Pagina per gruppi e comitive: menu fisso, caparra e conferma spiegati bene</a></li>
+      <li><a href="email-promemoria-appuntamenti-gennaio-ridurre-buchi-agenda.html">Email di promemoria per appuntamenti di gennaio: ridurre i buchi in agenda</a></li>
+      <li><a href="scheda-google-bb-bassa-stagione-colazione-parcheggio-checkin.html">Scheda Google per B&amp;B a bassa stagione: colazione, parcheggio e check-in flessibile</a></li>
+      <li><a href="video-benvenuto-home-30-secondi-chi-sei-cosa-fai.html">Video di benvenuto sulla home: 30 secondi per dire chi sei e cosa fai</a></li>
+      <li><a href="pagina-recensioni-sito-sceglierle-ordinarle-aggiornarle.html">Pagina delle recensioni sul sito: sceglierle, ordinarle e aggiornarle</a></li>
+      <li><a href="messaggi-vocali-clienti-quando-evitarli-cosa-scrivere.html">Messaggi vocali ai clienti: quando evitarli e cosa scrivere invece</a></li>
+      <li><a href="foto-ecommerce-alimentari-confezione-peso-scadenza.html">Foto per e-commerce di alimentari: confezione, peso e scadenza leggibili</a></li>
+      <li><a href="calendario-saldi-invernali-abbigliamento-due-settimane-senza-svendere.html">Calendario saldi invernali per negozi di abbigliamento: due settimane senza svendere tutto</a></li>
+      <li><a href="pagina-domande-prima-prenotare-estetiste-benessere.html">Pagina «Domande prima di prenotare» per estetiste e centri benessere</a></li>
+      <li><a href="scheda-google-elettricisti-idraulici-emergenze-zone-tempi.html">Scheda Google per elettricisti e idraulici: emergenze, zone e tempi di intervento</a></li>
+      <li><a href="backup-fine-anno-pc-negozio-cosa-salvare-gennaio.html">Backup di fine anno per il PC del negozio: cosa salvare prima di gennaio</a></li>
+      <li><a href="contenuti-negozi-animali-gennaio-freddo-alimentazione-servizi.html">Contenuti per negozi di animali a gennaio: freddo, alimentazione e servizi invernali</a></li>
+      <li><a href="pagina-corsi-presenza-programma-posti-lista-attesa.html">Pagina per vendere corsi in presenza: programma, posti e lista d&#x27;attesa</a></li>
+      <li><a href="foto-prima-dopo-fine-anno-lavori-migliori-senza-esagerare.html">Foto del prima e dopo a fine anno: scegliere i lavori migliori senza esagerare</a></li>
+      <li><a href="email-buono-regalo-gennaio-invito-usarlo.html">Email per chi ha ricevuto un buono regalo: invito a usarlo a gennaio</a></li>
+      <li><a href="scheda-google-fotografi-portfolio-tempi-consegna-pacchetti.html">Scheda Google per fotografi: portfolio, tempi di consegna e pacchetti spiegati</a></li>
+      <li><a href="pagina-servizi-domicilio-anziani-fiducia-referenze-contatti.html">Pagina dei servizi a domicilio per anziani: fiducia, referenze e contatti semplici</a></li>
+      <li><a href="storie-evidenza-instagram-ordinate-servizi-prezzi-recensioni.html">Storie in evidenza di Instagram ordinate: servizi, prezzi, dove siamo, recensioni</a></li>
+      <li><a href="promemoria-manutenzione-annuale-contattare-clienti-momento-giusto.html">Promemoria per la manutenzione annuale: contattare i clienti al momento giusto</a></li>
+      <li><a href="foto-banco-macelleria-pescheria-gennaio-freschezza-feste.html">Foto per il banco di macelleria e pescheria a gennaio: freschezza dopo le feste</a></li>
+      <li><a href="pagina-riparazioni-ritiro-preventivo-tempi-senza-telefonate.html">Pagina per le riparazioni: ritiro, preventivo e tempi senza telefonate infinite</a></li>
+      <li><a href="email-inizio-anno-aziende-clienti-riepilogo-proposta-sola.html">Email di inizio anno alle aziende clienti: un riepilogo utile e una proposta sola</a></li>
+      <li><a href="scheda-google-agenzie-viaggio-partenze-gruppo-consulenza.html">Scheda Google per agenzie di viaggio: partenze di gruppo e consulenza in sede</a></li>
+      <li><a href="video-tutorial-breve-clienti-usare-prodotto-dopo-acquisto.html">Video tutorial breve per i clienti: come usare il prodotto dopo l&#x27;acquisto</a></li>
+      <li><a href="pagina-chi-ci-ha-scelto-artigiani-tipi-clienti-lavori.html">Pagina «Chi ci ha scelto» per artigiani: tipi di clienti e lavori tipici</a></li>
+      <li><a href="controllo-inizio-anno-account-social-accessi-ruoli-recupero.html">Controllo di inizio anno degli account social: accessi, ruoli e numeri di recupero</a></li>
+      <li><a href="foto-vendere-gruppi-locali-gennaio-prezzo-paese-primo-scatto.html">Foto per vendere sui gruppi locali a gennaio: prezzo e paese nel primo scatto</a></li>
+      <li><a href="pagina-abbonamenti-lavanderia-stireria-pacchetti-famiglie-uffici.html">Pagina per abbonamenti di lavanderia e stireria: pacchetti per famiglie e uffici</a></li>
+      <li><a href="email-conferma-ordine-foto-prodotto-pronto.html">Email per confermare un ordine con foto del prodotto pronto</a></li>
+      <li><a href="scheda-google-negozi-galleria-piano-vicini-orari-centro.html">Scheda Google per negozi dentro una galleria commerciale: piano, negozi vicini e orari del centro</a></li>
+      <li><a href="pagina-usato-garantito-controlli-garanzia-scritta.html">Pagina per vendere l&#x27;usato garantito: controlli fatti e garanzia scritta</a></li>
+      <li><a href="contenuti-gennaio-fioristi-piante-interno-ricorrenze.html">Contenuti di gennaio per fioristi: piante da interno e ricorrenze del mese</a></li>
+    </ul>
 
     <h2>Tendenze dal web: le ricerche più fatte del 2026</h2>
+    <ul class="guide-list">
+      <li><a href="spider-man-brand-new-day-uscita.html">Spider-Man: Brand New Day: uscita, cast e cosa sappiamo finora</a></li>
+      <li><a href="toy-story-5-uscita-trama.html">Toy Story 5: quando esce, la trama e dove vederlo</a></li>
+      <li><a href="resident-evil-requiem-uscita-requisiti.html">Resident Evil Requiem: uscita, piattaforme e requisiti PC</a></li>
+      <li><a href="pokemon-pokopia-cosa-e-uscita.html">Pokémon Pokopia: cos'è, quando esce e su quali piattaforme</a></li>
+      <li><a href="haaland-messi-mbappe-streaming-partite.html">Haaland, Messi e Mbappé: come seguire partite e gol in streaming legale</a></li>
+      <li><a href="giochi-console-usati-conservare-rivendere.html">Come conservare e rivendere giochi e console usati senza perdere valore</a></li>
+      <li><a href="obsession-film-trama-cosa-sappiamo.html">Obsession: il film di cui tutti parlano, trama e cosa sappiamo finora</a></li>
+      <li><a href="sterling-point-serie-tv-trama.html">Sterling Point: la serie TV, trama, cast e dove seguirla</a></li>
+      <li><a href="east-of-eden-serie-trama-cosa-sappiamo.html">East of Eden: la nuova serie, trama e cosa sappiamo finora</a></li>
+      <li><a href="teach-you-a-lesson-serie-trama.html">Teach You a Lesson: la serie, trama e perché è tra le più cercate</a></li>
+      <li><a href="bairan-banjaare-canzone-virale.html">Bairan dei Banjaare: la canzone virale, testo e perché tutti la cercano</a></li>
+      <li><a href="san-antonio-spurs-nba-streaming-legale-italia.html">San Antonio Spurs: come seguire la NBA dall&#x27;Italia in streaming legale</a></li>
+      <li><a href="montreal-canadiens-nhl-streaming-legale-italia.html">Montreal Canadiens: come seguire la NHL dall&#x27;Italia in streaming legale</a></li>
+      <li><a href="curacao-mondiali-squadra-sorpresa.html">Curaçao ai Mondiali: la squadra a sorpresa, storia e come seguirla</a></li>
+      <li><a href="capo-verde-mondiali-squadra-sorpresa.html">Capo Verde ai Mondiali: la squadra a sorpresa, storia e come seguirla</a></li>
+    </ul>
+
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="nl-band">
+          <h2>Tutorial</h2>
+    <ul class="guide-list">
+      <li><a href="tutorial-avere-sito-attivita.html">Come faccio per avere un sito per la mia attività</a></li>
+      <li><a href="tutorial-farsi-trovare-google-citta.html">Come si fa a farsi trovare su Google nella propria città</a></li>
+      <li><a href="tutorial-creare-email-nome-attivita.html">Come faccio per creare le email con il nome della mia attività</a></li>
+      <li><a href="tutorial-aggiornare-sito-orari-foto-offerte.html">Come si aggiorna il sito con orari, foto e offerte nuove</a></li>
+      <li><a href="tutorial-modulo-contatto-sito.html">Come faccio per ricevere richieste dal sito con un modulo di contatto</a></li>
+      <li><a href="tutorial-collegare-sito-whatsapp.html">Come si collega il sito a WhatsApp</a></li>
+      <li><a href="tutorial-leggere-visite-sito.html">Come faccio per leggere le visite del mio sito</a></li>
+      <li><a href="tutorial-scheda-google-attivita.html">Come si fa la scheda Google della propria attività</a></li>
+      <li><a href="tutorial-recensioni-clienti-sito.html">Come faccio per mettere le recensioni dei clienti sul sito</a></li>
+      <li><a href="tutorial-rinnovare-dominio-senza-perdere-sito.html">Come si rinnova il dominio senza perdere il sito</a></li>
+    </ul>
+    <h2>Non trovi la risposta?</h2>
+      <p>Raccontaci cosa ti serve: se vuoi, al tuo sito e ai tuoi social pensiamo noi, a partire da 99€ per sempre.</p>
+      <a class="btn btn-green" href="index.html#contatti">Contattaci</a>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>SitoA99</strong> è un servizio di <strong>Siti Web &amp; Social Media Manager</strong> — Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p>
+    <p><a href="privacy.html">Privacy e cookie</a></p>
+  </div>
+</footer>
+
+<script type="module" src="auth.js"></script>
+
+<script>
+(function(){
+  var servizi = [
+    {t:"Sito vetrina: cos'è, per chi è, cosa include e quanto costa", u:"https://gianlucabisesisocialmediamanager.space/sito-vetrina.html", k:"sito vetrina prezzo costo negozio"},
+    {t:"Negozio online (e-commerce): vendere su internet", u:"https://gianlucabisesisocialmediamanager.space/e-commerce.html", k:"ecommerce vendere online negozio shop"},
+    {t:"Sito per ristoranti e pizzerie: menù, prenotazioni e ordini", u:"https://gianlucabisesisocialmediamanager.space/sito-ristorante.html", k:"ristorante pizzeria menu prenotazioni ordini"},
+    {t:"Sito per hotel, B&B e case vacanza: più prenotazioni dirette", u:"https://gianlucabisesisocialmediamanager.space/sito-hotel-bb.html", k:"hotel bb bed breakfast case vacanza prenotazioni booking"},
+    {t:"Sito per professionisti e artigiani: farsi scegliere dai clienti", u:"https://gianlucabisesisocialmediamanager.space/sito-professionisti.html", k:"professionisti artigiani avvocato idraulico elettricista"},
+    {t:"Portfolio per fotografi e creativi: mostrare i propri lavori", u:"https://gianlucabisesisocialmediamanager.space/portfolio.html", k:"portfolio fotografo lavori foto creativi"},
+    {t:"Blog e sito di contenuti: attirare clienti con gli articoli", u:"https://gianlucabisesisocialmediamanager.space/blog.html", k:"blog articoli contenuti scrivere"},
+    {t:"Landing page per promozioni: una pagina che vende un'offerta", u:"https://gianlucabisesisocialmediamanager.space/landing-page.html", k:"landing page promozione offerta campagna"}
+  ];
+  var dati = servizi.slice();
+  document.querySelectorAll('.guide-list li').forEach(function(li){
+    var a = li.querySelector('a');
+    var titolo = li.textContent.replace('(in arrivo)','').trim();
+    dati.push({t: titolo, u: a ? a.getAttribute('href') : null, k: ""});
+  });
+  function norm(s){ return (s||"").toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
+  var input = document.getElementById('cerca-input');
+  var box = document.getElementById('cerca-risultati');
+  var form = document.getElementById('cerca-form');
+  function cerca(){
+    var q = norm(input.value).trim();
+    box.innerHTML = "";
+    if(q.length < 2){ return; }
+    var parole = q.split(/\s+/);
+    var trovati = dati.filter(function(d){
+      var testo = norm(d.t + " " + (d.k||""));
+      return parole.every(function(p){ return testo.indexOf(p) !== -1; });
+    }).slice(0, 10);
+    if(trovati.length === 0){
+      box.innerHTML = '<span class="nessuno">Per questa ricerca non c\'è ancora una guida pronta. Contattaci con i pulsanti qui sotto: la prepariamo noi.</span>';
+      return;
+    }
+    trovati.forEach(function(d){
+      if(d.u){
+        var a = document.createElement('a');
+        a.href = d.u; a.textContent = d.t;
+        box.appendChild(a);
+      } else {
+        var s = document.createElement('span');
+        s.textContent = d.t + " (in arrivo)";
+        box.appendChild(s);
+      }
+    });
+  }
+  input.addEventListener('input', cerca);
+  form.addEventListener('submit', function(e){ e.preventDefault(); cerca(); });
+  var q0 = new URLSearchParams(location.search).get('q');
+  if(q0){ input.value = q0; cerca(); }
+})();
+</script>
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", function () {
+    navigator.serviceWorker.register("sw.js").catch(function () {});
+  });
+}
+</script>
+<style>.bp-chip{overflow:hidden}.bp-chip-wide{width:84px!important}.bp-chip img.bp-logo{max-width:100%;max-height:22px;object-fit:contain;display:block}.bp-chip-wide img.bp-logo{width:auto;max-width:78px;height:auto;max-height:24px}.bp-pill{display:flex;align-items:center;justify-content:flex-start;gap:12px;width:92%;max-width:500px;min-height:46px;margin:0 auto 7px;padding:7px 16px;border:2px solid #c9a227;border-radius:999px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);font-weight:700;font-size:.85rem;line-height:1.25;text-align:left;font-family:'Poppins',Arial,Helvetica,sans-serif;box-sizing:border-box}.bp-pill .bp-cta{font-weight:900;white-space:nowrap;text-decoration:underline;text-underline-offset:3px}.bp-pill>span:last-child{flex:1 1 auto;min-width:0}.bp-chip{flex:0 0 auto;width:30px;height:30px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.95rem;box-sizing:border-box}.bp-chip small{font-size:.85rem}.bp-satispay{background:linear-gradient(135deg,#ff3d2e,#e01e14);color:#ffffff}.bp-satispay .bp-chip{background:#ffffff;color:#e01e14}.bp-revolut{background:#0b0b0d;color:#ffffff}.bp-revolut .bp-chip{background:#ffffff;color:#0b0b0d}.bp-revbiz{background:linear-gradient(135deg,#123a63,#0a1e38);color:#ffffff}.bp-revbiz .bp-chip{background:#ffffff;color:#0a2a52}.bp-duo{background:linear-gradient(135deg,#d9ab2d,#a87f14);color:#2e2100}.bp-duo .bp-chip{background:#3a2c05;color:#f2c94c}.bp-edison{background:linear-gradient(135deg,#8dc63f,#4c9a2a);color:#ffffff}.bp-edison .bp-chip{background:#ffffff;color:#4c9a2a}@media (max-width:560px){.bp-pill{font-size:.85rem;padding:7px 12px;gap:8px}.bp-chip{width:30px;height:30px;font-size:.9rem}.bp-chip-wide{width:72px!important}}</style>
+<a class="bp-pill bp-satispay" href="https://web.satispay.com/promocode/289ca38e-bb15-440d-ae0c-bcb210de883a" target="_blank" rel="noopener sponsored"><span class="bp-chip bp-chip-wide"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/satispay.svg" alt="Satispay"></span><span>Non hai ancora Satispay? Per te <b>5€ di benvenuto</b> &nbsp;<span class="bp-cta">Scarica ora</span></span></a>
+<a class="bp-pill bp-revolut" href="https://revolut.com/referral/?referral-code=bisesig!DEC1-26-AR&geo-redirect" target="_blank" rel="noopener sponsored"><span class="bp-chip bp-chip-wide"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/revolut.svg" alt="Revolut"></span><span>Non hai ancora Revolut? Unisciti a <b>oltre 80 milioni di utenti</b> &nbsp;<span class="bp-cta">Scarica ora</span></span></a>
+<a class="bp-pill bp-revbiz" href="https://business.revolut.com/signup?promo=C2B-DEC2-26-AR-H1&ext=bisesig&context=C2B_REFERRAL" target="_blank" rel="noopener sponsored"><span class="bp-chip bp-chip-wide"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/revolut.svg" alt="Revolut"></span><span>Hai un'azienda? <b>Revolut Business</b>, il conto business semplice e veloce &nbsp;<span class="bp-cta">Apri il conto</span></span></a>
+<a class="bp-pill bp-paypal" href="https://www.paypal.com/cgi-bin/webscr?cmd=_xclick&business=Giuliame1975%40libero.it&item_name=Sito%20web%20vetrina%20-%20Siti%20Web%20%26%20Social%20Media%20Manager&amount=99.00&currency_code=EUR&lc=IT" target="_blank" rel="noopener"><span class="bp-chip"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/paypal.svg" alt="PayPal"></span><span>Paghi con <b>PayPal</b> &nbsp;<span class="bp-cta">Paga ora</span></span></a>
+<a class="bp-pill bp-stripe" href="https://gianlucabisesisocialmediamanager.space/" target="_blank" rel="noopener"><span class="bp-chip"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/stripe.svg" alt="Stripe"></span><span>Paghi a rate con <b>Stripe</b> &nbsp;<span class="bp-cta">In attivazione</span></span></a>
+<a class="bp-pill bp-edison" href="https://aklam.io/yv1GC9uJ" target="_blank" rel="noopener sponsored"><span class="bp-chip bp-chip-wide"><img class="bp-logo" src="https://gianlucabisesisocialmediamanager.space/img/banche/edison.svg" alt="Edison"></span><span>Passi a <b>Edison</b>? Luce e gas con <b>bonus di benvenuto</b> &nbsp;<span class="bp-cta">Scopri l'offerta</span></span></a>
+<a class="bp-pill bp-duo" href="https://gianlucabisesisocialmediamanager.space/vetrina-duo.html"><span class="bp-chip"><small>VD</small></span><span><b>Vetrina Duo</b>: card sconti <b>-50% e 2x1</b> a <b>4,99€/anno</b> &nbsp;<span class="bp-cta">Scopri di più</span></span></a>
+<script data-goatcounter="https://sitoa99.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+/* Chat Falco: sposta il pulsante accanto alla lente — regola 25/12/2026 */
+(function(){var slot=document.getElementById('cf-slot');if(!slot)return;var n=0;var t=setInterval(function(){var b=document.querySelector('.cf-blocco');if(b){slot.appendChild(b);clearInterval(t);}else if(++n>40){clearInterval(t);}},200);})();
+</script>
+<script src="chat-falco.js" defer></script>
+<script id="protezione-copia-js">
+/* Protezione contenuti dalla copia (deterrente): tasto destro, selezione, trascinamento, scorciatoie */
+document.addEventListener('contextmenu', function(e){ e.preventDefault(); });
+document.addEventListener('dragstart', function(e){ e.preventDefault(); });
+document.addEventListener('copy', function(e){ e.preventDefault(); });
+document.addEventListener('cut', function(e){ e.preventDefault(); });
+document.addEventListener('keydown', function(e){
+  if((e.ctrlKey || e.metaKey) && ['c','x','u','s','p','a'].includes(e.key.toLowerCase())){ e.preventDefault(); }
+  if(e.key === 'F12'){ e.preventDefault(); }
+});
+</script>
+<div class="installa-app" style="text-align:center;margin:18px auto;max-width:500px;padding:0 12px"><button type="button" id="btn-installa-app" style="background:linear-gradient(180deg,#f5c542,#d9a41c);color:#20303f;border:2px solid #c9a227;border-radius:999px;padding:10px 24px;font-weight:800;font-size:1rem;cursor:pointer;width:100%">📲 Scarica l'app sul cellulare</button><p id="installa-app-hint" style="display:none;font-size:.9rem;color:#445;margin-top:8px">Per installare: apri il menu del browser (⋮ oppure Condividi) e tocca «Installa app» o «Aggiungi a schermata Home».</p></div>
+<script src="installa-app.js" defer></script>
+</body>
+</html>
+ le ricerche più fatte del 2026</h2>
     <ul class="guide-list">
       <li><a href="spider-man-brand-new-day-uscita.html">Spider-Man: Brand New Day: uscita, cast e cosa sappiamo finora</a></li>
       <li><a href="toy-story-5-uscita-trama.html">Toy Story 5: quando esce, la trama e dove vederlo</a></li>
