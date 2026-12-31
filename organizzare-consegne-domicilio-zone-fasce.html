@@ -33,7 +33,7 @@ img{-webkit-user-drag:none!important;user-drag:none!important}
 </style>
 </head>
 <body>
-<header class="site-header"><div class="container header-inner"><div class="brand"><a href="index.html"><img src="logo.webp" alt="Logo SitoA99 — Il tuo sito vetrina a 99€"></a><div><span class="brand-name">SitoA99</span><span class="brand-sub">Il tuo sito vetrina</span></div></div><nav class="main-nav"><a href="index.html">Home</a><a href="guide.html">Guide e soluzioni</a><a href="index.html#pacchetti">Pacchetti</a><a href="index.html#contatti">Contatti</a><a href="account.html" id="auth-link">Accedi</a></nav></div></header>
+<header class="site-header"><div class="container header-inner"><div class="brand"><a href="index.html"><img src="logo.webp" alt="Logo SitoA99 — Il tuo sito vetrina a 99€"></a><div><span class="brand-name">SitoA99</span><span class="brand-sub">Il tuo sito vetrina</span></div></div><nav class="main-nav"><a href="index.html">Home</a><a href="guide.html">Guide e soluzioni</a><a href="index.html#pacchetti">Pacchetti</a><a href="https://prezzipazzi.store" target="_blank" rel="noopener" class="nav-shop">Negozio Online</a> <a href="index.html#contatti">Contatti</a><a href="account.html" id="auth-link">Accedi</a></nav></div></header>
 <section class="section"><div class="container guida-articolo">
 <p><a href="guide.html">&larr; Tutte le guide</a></p>
 <h1>Organizzare le consegne a domicilio in zone e fasce orarie chiare</h1>
@@ -60,8 +60,9 @@ img{-webkit-user-drag:none!important;user-drag:none!important}
 </div></section>
 <footer class="site-footer"><div class="container footer-inner"><p><strong>SitoA99</strong> è un servizio di <strong>Siti Web &amp; Social Media Manager</strong> — Gianluca Bisesi, Termini Imerese (PA), servizi online in tutta Italia.</p><p><a href="privacy.html">Privacy e cookie</a></p></div></footer>
 <script type="module" src="auth.js"></script>
-<div style="background:#122019;color:#cfe0d6;padding:18px 12px;text-align:center;font-family:Arial,sans-serif;font-size:14px;line-height:1.9"><strong>La nostra rete</strong><br><a href="https://vetrinaoccasioni.site/" style="color:#ffb37a">Vetrina Occasioni</a> &middot; <a href="https://vetrinaauto.space/" style="color:#ffb37a">Vetrina Auto</a> &middot; <a href="https://vetrinaterminiimerese.fun/" style="color:#ffb37a">Vetrina Termini Imerese</a> &middot; <a href="https://gianlucabisesisocialmediamanager.space/" style="color:#ffb37a">Gianluca Bisesi Social Media Manager</a> &middot; <a href="https://sitoa99.it/" style="color:#ffb37a">Sito a 99€</a> &middot; <a href="https://www.vetrina2027.it/" style="color:#ffb37a">Siti Web &amp; Social Media Manager</a></div>
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("sw.js").catch(function(){})});}</script>
+
+<p style="text-align:center;font-size:.85rem;color:#667;margin:14px 0 4px">Servizio offerto da <a href="https://gianlucabisesisocialmediamanager.space/">Gianluca Bisesi — Siti Web &amp; Social Media Manager</a></p>
 <script data-goatcounter="https://sitoa99.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 <script src="chat-falco.js" defer></script>
 <script id="protezione-copia-js">
@@ -75,4 +76,6 @@ document.addEventListener('keydown', function(e){
   if(e.key === 'F12'){ e.preventDefault(); }
 });
 </script>
+<div class="installa-app" style="text-align:center;margin:18px auto;max-width:500px;padding:0 12px"><button type="button" id="btn-installa-app" style="background:linear-gradient(180deg,#f5c542,#d9a41c);color:#20303f;border:2px solid #c9a227;border-radius:999px;padding:10px 24px;font-weight:800;font-size:1rem;cursor:pointer;width:100%">📲 Scarica l'app sul cellulare</button><p id="installa-app-hint" style="display:none;font-size:.9rem;color:#445;margin-top:8px">Per installare: apri il menu del browser (⋮ oppure Condividi) e tocca «Installa app» o «Aggiungi a schermata Home».</p></div>
+<script src="installa-app.js" defer></script>
 </body></html>
