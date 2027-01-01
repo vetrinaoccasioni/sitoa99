@@ -28,6 +28,15 @@
       (GC ? '<p><span id="tc-visite">\uD83D\uDC41\uFE0F Visite: <strong id="tc-visite-num">\u2026</strong></span></p>' : "");
     document.body.appendChild(f);
     if (GC) {
+      /* Contatore visite GoatCounter: codice sito «sitoa99», lo stesso dello
+         script di conteggio in pagina (data-goatcounter). Se il dato non e'
+         recuperabile (servizio non risponde, contatore pubblico non attivo),
+         la pillola NON si nasconde piu': resta visibile l'etichetta «Visite»
+         senza numero. Correzione 01/01/2027. */
+      var soloEtichetta = function () {
+        var el = document.getElementById("tc-visite-num");
+        if (el) el.textContent = "";
+      };
       var path = encodeURIComponent(location.pathname || "/");
       fetch("https://" + GC + ".goatcounter.com/counter/" + path + ".json")
         .then(function (r) { if (!r.ok) throw 0; return r.json(); })
@@ -35,9 +44,14 @@
           var n = (d && d.count) || "";
           var el = document.getElementById("tc-visite-num");
           if (el && n) el.textContent = n;
-          else { var w = document.getElementById("tc-visite"); if (w) w.style.display = "none"; }
+          else soloEtichetta();
         })
-        .catch(function () { var w = document.getElementById("tc-visite"); if (w) w.style.display = "none"; });
+        .catch(soloEtichetta);
+      /* Se la risposta non arriva in tempo utile, niente «…» per sempre */
+      setTimeout(function () {
+        var el = document.getElementById("tc-visite-num");
+        if (el && el.textContent === "\u2026") soloEtichetta();
+      }, 4000);
     }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", monta);
