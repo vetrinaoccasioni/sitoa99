@@ -25,16 +25,16 @@ h1,h2,h3{font-family:'Poppins',system-ui,sans-serif;line-height:1.2;color:var(--
 h2{font-size:2rem;margin-bottom:14px}
 .section{padding:64px 0}
 .section-alt{background:#fff}
-.section-lead{color:var(--muted);max-width:640px;margin-bottom:26px}
+.section-lead{color:var(--muted);max-width:640px;margin:0 auto 26px;text-align:center}
 
 /* ===== Testata sottile: logo a sinistra, menu a destra ===== */
-.site-header{background:#fff;border-bottom:3px solid var(--green);position:sticky;top:0;z-index:50}
+.site-header{background:#fff;border-bottom:3px solid var(--green)}
 .site-header>img{max-height:52px;width:auto;margin:6px auto}
 .header-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:12px}
-.brand img{height:52px;width:auto;display:block}
-.brand-name{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.5rem;color:var(--ink);display:block;line-height:1.1}
-.brand-sub{display:block;font-size:.78rem;letter-spacing:2.5px;text-transform:uppercase;color:var(--green);font-weight:600}
+.brand img{height:104px;width:auto;display:block}
+.brand-name{font-family:'Poppins',sans-serif;font-weight:800;font-size:2.7rem;color:var(--ink);display:block;line-height:1.1}
+.brand-sub{display:block;font-size:1.02rem;letter-spacing:3.5px;text-transform:uppercase;color:var(--green);font-weight:600}
 .brand-link{text-decoration:none}
 .main-nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .main-nav a{color:var(--ink);text-decoration:none;font-weight:600;font-size:.98rem}
@@ -42,7 +42,8 @@ h2{font-size:2rem;margin-bottom:14px}
 .nav-dropdown{position:relative}
 .nav-dropdown .dropdown-toggle{cursor:pointer}
 .dropdown-panel{display:none;position:absolute;top:100%;left:0;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 14px 34px rgba(18,32,25,.14);min-width:280px;padding:8px;z-index:60}
-.nav-dropdown:hover .dropdown-panel,.nav-dropdown:focus-within .dropdown-panel{display:block}
+.nav-dropdown.aperto .dropdown-panel{display:block}
+@media (hover:hover) and (pointer:fine){.nav-dropdown:hover .dropdown-panel{display:block}}
 .dropdown-panel a{display:block;padding:8px 10px;border-radius:8px;font-weight:500}
 .dropdown-panel a:hover{background:var(--mint)}
 
@@ -56,7 +57,7 @@ h2{font-size:2rem;margin-bottom:14px}
 .btn-green:hover{background:var(--green-dark)}
 .btn-social{background:#fff;color:var(--ink);border-color:var(--line)}
 .btn-social:hover{border-color:var(--green);color:var(--green-dark)}
-.social-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.social-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px;justify-content:center}
 
 /* ===== Hero diviso in due colonne con scheda prezzo ===== */
 .hero2{padding:58px 0 66px;background:linear-gradient(180deg,#fff 0%,var(--paper) 100%)}
@@ -85,7 +86,7 @@ h2{font-size:2rem;margin-bottom:14px}
 /* ===== Come funziona: linea del tempo orizzontale ===== */
 .timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:34px;position:relative}
 .timeline::before{content:"";position:absolute;top:23px;left:6%;right:6%;height:3px;background:var(--mint);z-index:0}
-.tl-step{position:relative;z-index:1;text-align:left}
+.tl-step{position:relative;z-index:1;text-align:center}
 .tl-step .step-num{display:flex;align-items:center;justify-content:center;width:47px;height:47px;border-radius:50%;background:var(--orange);color:#fff;font-family:'Poppins',sans-serif;font-weight:800;font-size:1.2rem;margin-bottom:12px;border:4px solid #fff;box-shadow:0 4px 12px rgba(18,32,25,.15)}
 .tl-step h3{font-size:1.05rem;margin-bottom:5px}
 .tl-step p{color:var(--muted);font-size:.95rem}
@@ -209,7 +210,7 @@ div[style*="background:#122019"][style*="font-family:Arial,sans-serif"]{display:
 .evx-blob.b1{width:340px;height:340px;background:var(--evx-gold);top:-120px;right:-70px;}
 .evx-blob.b2{width:280px;height:280px;background:var(--evx-sky);bottom:-130px;left:-60px;animation-duration:20s;animation-delay:-6s;opacity:.32;}
 .evx-blob.b3{width:190px;height:190px;background:#2ee6a8;top:38%;left:56%;animation-duration:13s;animation-delay:-3s;opacity:.22;}
-.evx-blob-host>:not(.evx-blobs):not(.evx-badge){position:relative;z-index:1;}
+.evx-blob-host>:not(.evx-blobs){position:relative;z-index:1;}
 @keyframes evxDrift{
   from{transform:translate(0,0) scale(1);}
   50%{transform:translate(-34px,26px) scale(1.08);}
@@ -228,11 +229,7 @@ div[style*="background:#122019"][style*="font-family:Arial,sans-serif"]{display:
 @keyframes evxScroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
 
 /* ---------- Badge fluttuanti ---------- */
-.evx-badge{position:absolute;z-index:3;background:#fff;color:var(--evx-navy);font-weight:800;font-size:.82rem;line-height:1.25;padding:9px 16px;border-radius:999px;border:2px solid var(--evx-gold);box-shadow:0 10px 24px rgba(11,42,74,.25);animation:evxFloat 5.5s ease-in-out infinite;pointer-events:none;}
-.evx-badge-a{top:20px;right:3.5%;}
-.evx-badge-b{bottom:24px;left:2.5%;animation-delay:1.5s;}
 @keyframes evxFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-9px);}}
-@media (max-width:820px){.evx-badge{display:none;}}
 
 /* ---------- Vignette cartoon ---------- */
 .evx-vig-sec{padding-top:10px;}
@@ -282,7 +279,7 @@ div[style*="background:#122019"][style*="font-family:Arial,sans-serif"]{display:
 
 /* ---------- Movimento ridotto ---------- */
 @media (prefers-reduced-motion: reduce){
-  .evx-blob,.evx-marquee-track,.evx-badge,.evx-vig-frame img,.evx-video-frame,.evx-shine::after,.evx-steps.evx-on .step-num{animation:none !important;}
+  .evx-blob,.evx-marquee-track,.evx-vig-frame img,.evx-video-frame,.evx-shine::after,.evx-steps.evx-on .step-num{animation:none !important;}
   .evx-rev{opacity:1 !important;transform:none !important;transition:none !important;}
   .evx-progress{display:none;}
 }
@@ -320,4 +317,12 @@ div[style*="background:#122019"][style*="font-family:Arial,sans-serif"]{display:
 .evx-vs-tag.gold{background:var(--evx-gold);color:var(--evx-navy);box-shadow:0 6px 16px rgba(245,166,35,.45);}
 @media (prefers-reduced-motion: reduce){.evx-vs-card.evx-vs-good .evx-video-frame{animation:none !important;}}
 
-/* Pubblicazione Effetti Vivi — riattivazione build Pages 30/12/2026 */
+/* ===== CENTRATURA CARD — regola generale (Gianluca 01/01/2027): testo centrato in tutte le card ===== */
+body .tl-step .step-num{margin-left:auto;margin-right:auto}
+body .tp-card,body .price-col,body .price-card{text-align:center}
+body .check-item{flex-direction:column;align-items:center;text-align:center}
+body .price-col{align-items:center}
+body .price-col .tag{left:50%;transform:translateX(-50%)}
+body .price-card li{padding-left:0;text-align:center}
+body .price-card li::before{position:static;margin-right:8px}
+@media (max-width:640px){.brand img{height:72px}.brand-name{font-size:2rem}}
